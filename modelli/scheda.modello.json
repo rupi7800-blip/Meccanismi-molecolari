@@ -14,7 +14,7 @@
     { "id": "p2", "passo": "Secondo passaggio", "testo": "Che cosa succede.", "livello": "ipotesi", "fonti": [] }
   ],
   "precursori": [
-    { "nome": "Nome", "testo": "Ruolo.", "livello": "ipotesi", "fonti": [{ "tipo": "PMID", "id": "", "titolo": "", "verificata": false }] }
+    { "nome": "Nome", "testo": "Ruolo.", "livello": "ipotesi", "fonti": [] }
   ],
   "bersagli": [],
   "risultati": { "biologici": [], "fisiologici": [], "chimici": [], "biochimici": [] },

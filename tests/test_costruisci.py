@@ -15,6 +15,7 @@ MODELLO = json.loads((RADICE / "modelli" / "scheda.modello.json").read_text(enco
 class Controlli(unittest.TestCase):
     def setUp(self):
         self.s = copy.deepcopy(MODELLO)
+        self.s["precursori"][0]["fonti"] = [{"tipo": "PMID", "id": "", "titolo": "", "verificata": False}]
 
     def errori(self):
         return "\n".join(costruisci.controlla(self.s, "nome-scheda"))
@@ -25,6 +26,14 @@ class Controlli(unittest.TestCase):
     def test_senza_fonti_solo_ipotesi(self):
         self.s["funzionamento_normale"][0]["livello"] = "umano"
         self.assertIn("solo un'ipotesi", self.errori())
+
+    def test_fonte_vuota_non_basta(self):
+        self.s["precursori"][0]["livello"] = "umano"
+        self.assertIn("solo un'ipotesi", self.errori())
+
+    def test_campo_scritto_male(self):
+        self.s["bersaglio"] = []
+        self.assertIn("non previsto: bersaglio", self.errori())
 
     def test_verificata_senza_identificativo(self):
         self.s["precursori"][0]["fonti"][0]["verificata"] = True

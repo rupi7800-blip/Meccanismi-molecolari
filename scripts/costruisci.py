@@ -16,6 +16,11 @@ LIVELLI = {"consolidato", "umano", "animale", "provetta", "ipotesi"}
 RISULTATI = ("biologici", "fisiologici", "chimici", "biochimici")
 ELENCHI = ("funzionamento_normale", "alterazione", "precursori", "bersagli")
 CON_NOME = {"precursori", "bersagli"}
+CAMPI = {"id", "titolo", "domanda", "tipo", "data", "sintesi", "catena", "risultati", "lacune",
+         "conclusioni", "note", *ELENCHI}
+CAMPI_VOCE = {"nome", "testo", "livello", "fonti"}
+CAMPI_PASSO = {"id", "passo", "verso"} | CAMPI_VOCE
+CAMPI_FONTE = {"tipo", "id", "titolo", "verificata", "url"}
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FONTI = {
     "PMID": (r"\d{1,9}", "https://pubmed.ncbi.nlm.nih.gov/{}/"),
@@ -31,10 +36,17 @@ def pieno(x):
     return isinstance(x, str) and bool(x.strip())
 
 
-def controlla_voce(v, dove, errori, con_nome=False):
+def campi_ignoti(oggetto, ammessi, dove, errori):
+    """Un campo scritto male sparirebbe dalla pagina senza avviso."""
+    for c in sorted(set(oggetto) - ammessi):
+        errori.append(f"{dove}: campo non previsto: {c}")
+
+
+def controlla_voce(v, dove, errori, con_nome=False, ammessi=CAMPI_VOCE):
     if not isinstance(v, dict):
         errori.append(f"{dove}: non è un oggetto")
         return
+    campi_ignoti(v, ammessi, dove, errori)
     if not pieno(v.get("testo")):
         errori.append(f"{dove}: testo mancante")
     if con_nome and not pieno(v.get("nome")):
@@ -46,8 +58,8 @@ def controlla_voce(v, dove, errori, con_nome=False):
     if not isinstance(fonti, list):
         errori.append(f"{dove}: 'fonti' deve essere una lista")
         return
-    if not fonti and livello != "ipotesi":
-        errori.append(f"{dove}: senza fonti è ammessa solo un'ipotesi")
+    if livello != "ipotesi" and not any(isinstance(f, dict) and pieno(f.get("id")) for f in fonti):
+        errori.append(f"{dove}: senza una fonte identificata è ammessa solo un'ipotesi")
     for f in fonti:
         controlla_fonte(f, dove, errori)
 
@@ -58,6 +70,7 @@ def controlla_fonte(f, dove, errori):
         errori.append(f"{dove}: fonte non è un oggetto")
         return
     f.pop("url", None)
+    campi_ignoti(f, CAMPI_FONTE, f"{dove}: fonte", errori)
     tipo, ident = f.get("tipo"), f.get("id", "")
     if not isinstance(tipo, str) or tipo not in FONTI:
         errori.append(f"{dove}: tipo di fonte non valido ({tipo!r})")
@@ -81,6 +94,7 @@ def controlla(s, nome):
     if not isinstance(s, dict):
         return [f"{nome}: il file deve contenere un oggetto"]
     errori = []
+    campi_ignoti(s, CAMPI, nome, errori)
     for c in ("id", "titolo", "domanda", "tipo", "data", "sintesi"):
         if not pieno(s.get(c)):
             errori.append(f"{nome}: campo obbligatorio mancante: {c}")
@@ -126,7 +140,7 @@ def controlla(s, nome):
             errori.append(f"{nome}: nella catena ci sono id ripetuti")
         for i, p in enumerate(catena):
             dove = f"{nome}: catena {i}"
-            controlla_voce(p, dove, errori)
+            controlla_voce(p, dove, errori, ammessi=CAMPI_PASSO)
             if not isinstance(p, dict):
                 continue
             if not pieno(p.get("id")) or not pieno(p.get("passo")):
