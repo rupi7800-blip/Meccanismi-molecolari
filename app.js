@@ -1,6 +1,6 @@
 'use strict';
 const TIPI = { patologia: 'Patologia', azione: 'Azione o movimento', sostanza: 'Sostanza o molecola', altro: 'Altro' };
-const PROFONDITA = { completa: 'Completa', rapida: 'Rapida' };
+const PROFONDITA = { completa: 'Completo', rapida: 'Rapido' };
 const RISULTATI = ['biologici', 'fisiologici', 'chimici', 'biochimici'];
 const $ = (id) => document.getElementById(id);
 let schede = [];

@@ -34,6 +34,10 @@ class Controlli(unittest.TestCase):
         self.s["precursori"][0]["fonti"][0]["id"] = "abc"
         self.assertIn("non valido", self.errori())
 
+    def test_cifre_non_latine(self):
+        self.s["precursori"][0]["fonti"][0]["id"] = "\u0661\u0662"
+        self.assertIn("non valido", self.errori())
+
     def test_collegamento_calcolato_e_non_accettato_dal_file(self):
         f = self.s["precursori"][0]["fonti"][0]
         f["url"] = "javascript:alert(1)"

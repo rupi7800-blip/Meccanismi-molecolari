@@ -71,7 +71,7 @@ def controlla_fonte(f, dove, errori):
         errori.append(f"{dove}: fonte verificata senza identificativo")
     forma, indirizzo = FONTI[tipo]
     if ident and forma:
-        if not re.fullmatch(forma, ident):
+        if not re.fullmatch(forma, ident, re.ASCII):
             errori.append(f"{dove}: identificativo {tipo} non valido: {ident!r}")
         else:
             f["url"] = indirizzo.format(quote(ident, safe="/()-._;:") if tipo == "DOI" else ident)
@@ -91,7 +91,7 @@ def controlla(s, nome):
     if s["tipo"] not in TIPI:
         errori.append(f"{nome}: tipo non valido ({s['tipo']!r})")
     try:
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["data"]):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["data"], re.ASCII):
             raise ValueError
         date.fromisoformat(s["data"])
     except ValueError:
