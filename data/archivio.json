@@ -147,7 +147,7 @@
       "rankl",
       "indip"
      ],
-     "testo": "Le cellule tumorali producono PTHrP; nel topo la neutralizzazione di PTHrP potrebbe ridurre le lesioni (l'abstract dice «may»). Accanto a PTHrP contribuiscono IL-11, IL-8 e IL-6: in provetta, con terreni condizionati da linee di cellule tumorali, un anticorpo contro IL-8 ha ridotto di circa il 60% la formazione di osteoclasti, in un sistema che non passava da RANKL.",
+     "testo": "Le cellule tumorali producono PTHrP; nel topo la neutralizzazione di PTHrP potrebbe ridurre le lesioni (l'abstract dice «may»). Accanto a PTHrP contribuiscono IL-11, IL-8 e IL-6 (in modelli cellulari e murini anche le chinasi ABL, che attivano IL-6 e MMP1): in provetta, con terreni condizionati da linee di cellule tumorali, un anticorpo contro IL-8 ha ridotto di circa il 60% la formazione di osteoclasti, in un sistema che non passava da RANKL.",
      "livello": "animale",
      "fonti": [
       {
@@ -398,8 +398,8 @@
      ]
     },
     {
-     "nome": "Dormienza e recidiva tardiva",
-     "testo": "Nell'uomo la recidiva ossea può comparire anni o decenni dopo l'eliminazione del tumore primario; i fattori che regolano ingresso e uscita dalla dormienza sono considerati ipotesi.",
+     "nome": "Recidiva tardiva",
+     "testo": "Nell'uomo la recidiva ossea può comparire anni o decenni dopo l'eliminazione del tumore primario.",
      "livello": "consolidato",
      "fonti": [
       {
@@ -414,8 +414,24 @@
      ]
     },
     {
+     "nome": "Regolazione della dormienza",
+     "testo": "I fattori che regolano l'ingresso e l'uscita delle cellule dalla dormienza (angiogenesi, sorveglianza immunitaria, ipossia) sono considerati ipotesi.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32632400",
+       "doi": "10.1002/cnr2.1156",
+       "titolo": "Tumor dormancy in bone (Mayhew e coll., 2020)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1002/cnr2.1156",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32632400/"
+      }
+     ]
+    },
+    {
      "nome": "Carenza di estrogeni da terapia",
-     "testo": "Una condizione a monte della fragilità ossea: gli inibitori dell'aromatasi aumentano le fratture rispetto al tamoxifene (6,4% contro 5,1%, RR 1,27) in donne in premenopausa con soppressione ovarica.",
+     "testo": "Una condizione a monte della fragilità ossea, non delle metastasi: gli inibitori dell'aromatasi aumentano le fratture rispetto al tamoxifene (6,4% contro 5,1%, RR 1,27) in donne in premenopausa con soppressione ovarica.",
      "livello": "umano",
      "fonti": [
       {
@@ -647,7 +663,7 @@
       ]
      },
      {
-      "testo": "Trattamento adiuvante con denosumab nel carcinoma mammario precoce (D-CARE): nessuna differenza nella sopravvivenza libera da metastasi ossee (HR 0,97; denosumab 120 mg ogni 3-4 settimane per 5 anni); osteonecrosi della mandibola 5% contro meno dell'1% e ipocalcemia 7% contro 4%.",
+      "testo": "Trattamento adiuvante con denosumab nel carcinoma mammario precoce (D-CARE): nessuna differenza nella sopravvivenza libera da metastasi ossee (HR 0,97; denosumab 120 mg ogni 3-4 settimane per circa 6 mesi, poi ogni 12 settimane, per 5 anni in tutto); osteonecrosi della mandibola 5% contro meno dell'1% e ipocalcemia 7% contro 4%.",
       "livello": "umano",
       "fonti": [
        {
