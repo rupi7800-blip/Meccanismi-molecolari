@@ -4,7 +4,7 @@
  "domanda": "Come si adatta un muscolo all'allenamento di forza",
  "tipo": "azione",
  "data": "2026-12-21",
- "sintesi": "All'inizio la forza cresce soprattutto perché il sistema nervoso guida meglio il muscolo. Poi aumentano le dimensioni delle fibre: il carico meccanico è lo stimolo principale, la via mTORC1 fa crescere la sintesi di proteine più della degradazione, e contribuiscono ribosomi e cellule satelliti. Quale sensore trasformi la tensione in segnale non è ancora chiarito.",
+ "sintesi": "All'inizio la forza cresce soprattutto perché il sistema nervoso guida meglio il muscolo. Poi aumentano le dimensioni delle fibre: il carico meccanico è il candidato principale come stimolo, dopo la seduta la sintesi di proteine cresce più della degradazione e la via mTORC1 è il meccanismo chiave proposto. Possono contribuire ribosomi e cellule satelliti, queste ultime in modo diverso secondo il modello. Quale sensore trasformi la tensione in segnale non è ancora chiarito.",
  "funzionamento_normale": [
   {
    "testo": "Il muscolo scheletrico è circa il 40% del peso corporeo e contiene il 50-75% delle proteine del corpo; la sua massa dipende dall'equilibrio tra sintesi e degradazione delle proteine, sensibile a nutrizione, ormoni, attività fisica e malattie. La contrazione nasce dall'accoppiamento tra eccitazione della fibra e scorrimento dei filamenti, sostenuto dal metabolismo energetico.",
@@ -103,7 +103,7 @@
     "sintesi",
     "ribosomi"
    ],
-   "testo": "L'aumento di sintesi proteica guidato da mTORC1 è il meccanismo chiave, ma non l'unico. Nel topo l'attivazione acuta di mTORC1 da sovraccarico avviene anche senza Akt1, cioè senza dipendere dalla via classica IGF-1/Akt.",
+   "testo": "L'aumento di sintesi proteica guidato da mTORC1 è il meccanismo chiave, ma non l'unico. Le rassegne indicano che non richiede i segnali classici dei fattori di crescita.",
    "livello": "consolidato",
    "fonti": [
     {
@@ -115,16 +115,27 @@
     },
     {
      "tipo": "PMID",
-     "id": "33038070",
-     "doi": "10.14814/phy2.14599",
-     "titolo": "Transient activation of mTORC1 signaling is independent of Akt1 regulation (Miyazaki e coll., 2020)",
-     "verificata": true
-    },
-    {
-     "tipo": "PMID",
      "id": "22171534",
      "doi": "10.3109/10799893.2011.641978",
      "titolo": "Mechanotransduction pathways in skeletal muscle hypertrophy (Yamada e coll., 2012)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "akt",
+   "passo": "5 bis. Senza passare da Akt1",
+   "verso": [
+    "sintesi"
+   ],
+   "testo": "Nel topo senza Akt1 l'attivazione acuta di mTORC1 da sovraccarico avviene comunque: la via IGF-1/Akt1 non è indispensabile in quel modello.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "33038070",
+     "doi": "10.14814/phy2.14599",
+     "titolo": "Transient activation of mTORC1 signaling is independent of Akt1 regulation (Miyazaki e coll., 2020)",
      "verificata": true
     }
    ]
@@ -200,7 +211,7 @@
   {
    "id": "crescita",
    "passo": "9. Le fibre si ingrossano",
-   "testo": "Aumentano le dimensioni delle fibre, soprattutto di tipo II: in un esperimento di 8 settimane l'area delle fibre IIA è cresciuta lungo tutta la distribuzione, quella delle fibre I meno e in modo meno uniforme (17 uomini, analisi esplorativa).",
+   "testo": "Aumentano le dimensioni delle fibre: in un esperimento di 8 settimane su 17 uomini l'area delle fibre IIA è cresciuta lungo tutta la distribuzione, quella delle fibre I meno e in modo meno uniforme (analisi esplorativa).",
    "livello": "umano",
    "fonti": [
     {
@@ -244,7 +255,7 @@
   },
   {
    "nome": "Creatina",
-   "testo": "In una meta-analisi (12 studi, adulti sotto i 50 anni) creatina più forza dava 1,14 kg di massa magra in più rispetto alla sola forza. Un esperimento successivo, con 5 g al giorno e una fase iniziale di una settimana, non ha trovato guadagno aggiuntivo durante le 12 settimane di allenamento.",
+   "testo": "In una meta-analisi (12 studi, adulti sotto i 50 anni) creatina più forza dava 1,14 kg di massa magra in più rispetto alla sola forza. Un esperimento successivo con 5 g al giorno ha visto 0,51 kg in più dopo la sola settimana iniziale (soprattutto nelle donne), e nessun guadagno aggiuntivo durante le 12 settimane di allenamento.",
    "livello": "umano",
    "fonti": [
     {
@@ -265,7 +276,7 @@
   },
   {
    "nome": "Collagene (per il tendine)",
-   "testo": "Collagene idrolizzato: in uomini di mezza età (20 persone) ha aumentato area e rigidità del tendine rotuleo; in giovani (39 persone) non ha dato vantaggi. Risultati discordanti.",
+   "testo": "Collagene idrolizzato: in uomini di mezza età (20 persone, 30 g) ha aumentato area e rigidità del tendine rotuleo; in giovani (39 persone, 15 g) non ha dato vantaggi. Risultati discordanti.",
    "livello": "umano",
    "fonti": [
     {
@@ -337,7 +348,7 @@
   },
   {
    "nome": "Miostatina e recettore ActRIIB",
-   "testo": "Freno della massa muscolare; nel topo bloccare il suo recettore (ActRIIB), per esempio con follistatina, aumenta molto il muscolo. Questo non dimostra quanto pesi nell'allenamento umano.",
+   "testo": "Freno della massa muscolare; nel topo bloccare la via di segnale del recettore ActRIIB, per esempio con follistatina, aumenta molto il muscolo. Questo non dimostra quanto pesi nell'allenamento umano.",
    "livello": "animale",
    "fonti": [
     {
@@ -435,7 +446,7 @@
    },
    {
     "testo": "Secondo una rassegna può migliorare la sensibilità all'insulina e aumentare il trasportatore del glucosio GLUT4.",
-    "livello": "consolidato",
+    "livello": "ipotesi",
     "fonti": [
      {
       "tipo": "PMID",
@@ -464,8 +475,8 @@
   ],
   "biochimici": [
    {
-    "testo": "Una rassegna del 2005 riteneva i picchi di ormoni dopo la seduta importanti per la crescita.",
-    "livello": "consolidato",
+    "testo": "Una rassegna del 2005 riteneva i picchi di ormoni dopo la seduta importanti per la crescita: ipotesi poi ridimensionata (voce seguente).",
+    "livello": "ipotesi",
     "fonti": [
      {
       "tipo": "PMID",
@@ -505,6 +516,6 @@
   "Non approfonditi in questa scheda: vie della degradazione proteica (ubiquitina, autofagia), enzimi energetici, titina, architettura del muscolo, differenze tra uomini e donne.",
   "Le fonti segnate «verificata» sono state rilette nel riassunto su PubMed, non nel testo integrale."
  ],
- "conclusioni": "Il dato più solido è la sequenza: miglior guida nervosa all'inizio, poi crescita delle fibre sostenuta da carico meccanico, mTORC1 e sintesi proteica. Il punto più incerto è il primo anello molecolare, cioè come la cellula «sente» il carico. Questa scheda descrive meccanismi: non è un programma di allenamento né un consiglio su integratori.",
+ "conclusioni": "La sequenza meglio sostenuta è: miglior guida nervosa all'inizio, poi crescita delle fibre legata al carico meccanico. Il ruolo di mTORC1 è ben documentato soprattutto da rassegne e animali; nell'uomo è misurato l'aumento della sintesi proteica. Il punto più incerto è il primo anello molecolare, cioè come la cellula «sente» il carico. Questa scheda descrive meccanismi: non è un programma di allenamento né un consiglio su integratori.",
  "note": "Informazioni bibliografiche da PubMed."
 }

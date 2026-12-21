@@ -2,8 +2,8 @@
 
 ## Fatto
 - Fase 1: pagina con domanda, richiesta da copiare, ricerca nell'archivio, formato della scheda, controllo automatico, prove.
+- Fase 3: prima scheda (adattamento del muscolo all'allenamento di forza), fonti rilette nel riassunto e ricontrollate.
 
 ## Da fare
 - Fase 2: elenco degli argomenti delle altre piattaforme, con i collegamenti.
-- Fase 3: prima scheda vera (argomento da scegliere).
-- Fase 4: pubblicazione (da decidere: il sito pubblico rende leggibili schede e codice).
+- Fase 4: pubblicazione con GitHub Pages dal ramo main (richiesta di unione aperta; Roberto unisce e attiva Pages).
