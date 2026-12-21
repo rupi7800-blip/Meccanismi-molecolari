@@ -4,7 +4,7 @@
  "domanda": "Carcinoma mammario con metastasi ossee",
  "tipo": "patologia",
  "data": "2026-12-21",
- "sintesi": "Nell'osso le cellule del tumore mammario e le cellule dell'osso si alimentano a vicenda: il tumore produce fattori (PTHrP, IL-8, IL-11, IL-6) che spingono la distruzione dell'osso da parte degli osteoclasti, e l'osso distrutto libera TGF-β e altri fattori che fanno crescere il tumore. Questo schema («ciclo vizioso») nasce soprattutto da modelli animali e di laboratorio. Nelle persone con metastasi già presenti, denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza cambiare la sopravvivenza (non si sono letti confronti con nessun trattamento). Nella prevenzione dopo l'intervento i risultati sono discordanti.",
+ "sintesi": "Nell'osso le cellule del tumore mammario e le cellule dell'osso si alimentano a vicenda: il tumore produce fattori (PTHrP, IL-8, IL-11, IL-6) che spingono la distruzione dell'osso da parte degli osteoclasti, e l'osso distrutto libera TGF-β e altri fattori che fanno crescere il tumore. Questo schema («ciclo vizioso») nasce soprattutto da modelli animali e di laboratorio. Nelle persone con metastasi già presenti, denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza cambiare la sopravvivenza. Entrambi i farmaci agiscono sugli osteoclasti e non sono stati letti studi contro placebo: il dato non dice che l'acido zoledronico funzioni poco. Nella prevenzione dopo l'intervento i risultati sono discordanti.",
  "funzionamento_normale": [
   {
    "testo": "L'osso si rinnova di continuo: gli osteoclasti riassorbono osso vecchio, poi una fase di inversione prepara la superficie e gli osteoblasti depongono osso nuovo fino a riempire il vuoto. Riassorbimento e formazione sono strettamente accoppiati.",
@@ -84,7 +84,7 @@
     "fattori"
    ],
    "testo": "Le cellule tumorali raggiungono l'osso. CXCL12 (SDF-1) prodotto dall'osso e il recettore CXCR4 sulle cellule tumorali, insieme a E-selectina, sono indicati come importanti per l'arrivo e l'insediamento. Il ruolo specifico nella mammella è proposto, non provato in modo diretto.",
-   "livello": "consolidato",
+   "livello": "ipotesi",
    "fonti": [
     {
      "tipo": "PMID",
@@ -286,8 +286,22 @@
  ],
  "precursori": [
   {
-   "nome": "Tumore ER-positivo e ossotropismo",
-   "testo": "Il tumore con recettori degli estrogeni (ER) positivo ha maggiore incidenza di metastasi ossee negli stadi avanzati: riportato >87% contro <56% per ER-negativi. In un modello, cellule ER-positive «ossotrope» secernono IBSP e miR-19a, che attirano osteoclasti e ne stimolano la formazione.",
+   "nome": "Tumore ER-positivo: più metastasi ossee",
+   "testo": "Il tumore con recettori degli estrogeni (ER) positivo ha maggiore incidenza di metastasi ossee negli stadi avanzati: riportato >87% contro <56% per gli ER-negativi (dato dell'abstract).",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "34465793",
+     "doi": "10.1038/s41467-021-25473-y",
+     "titolo": "Exosomal miR-19a and IBSP... ER-positive breast cancer (Wu e coll., 2021)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Tumore ER-positivo: meccanismo proposto",
+   "testo": "In modelli, cellule ER-positive «ossotrope» secernono IBSP e miR-19a, che attirano osteoclasti e ne stimolano la formazione.",
    "livello": "animale",
    "fonti": [
     {
@@ -301,8 +315,8 @@
   },
   {
    "nome": "CXCL12, CXCR4, E-selectina",
-   "testo": "Nelle rassegne CXCL12/CXCR4, E-selectina e fattori di dormienza (ERK1/2, p38, TGF-β) compaiono tra i fattori per l'arrivo e il mantenimento delle cellule nell'osso.",
-   "livello": "consolidato",
+   "testo": "Nelle rassegne CXCL12/CXCR4, E-selectina e fattori di dormienza (ERK1/2, p38, TGF-β) compaiono tra i fattori indicati per l'arrivo e il mantenimento delle cellule nell'osso; la prova diretta nella mammella manca.",
+   "livello": "ipotesi",
    "fonti": [
     {
      "tipo": "PMID",
@@ -359,7 +373,7 @@
  "bersagli": [
   {
    "nome": "RANKL",
-   "testo": "RANKL, bersaglio di denosumab (anticorpo). Nelle metastasi ossee mammarie denosumab ha ritardato il primo evento scheletrico più dell'acido zoledronico (HR 0,82) senza cambiare la sopravvivenza; è più frequente l'ipocalcemia. In un altro studio sul tumore avanzato (non mammella) era solo non inferiore.",
+   "testo": "RANKL, bersaglio di denosumab (anticorpo). Nelle metastasi ossee mammarie denosumab ha ritardato il primo evento scheletrico più dell'acido zoledronico (HR 0,82) senza cambiare la sopravvivenza; con denosumab è più frequente l'ipocalcemia, con acido zoledronico più eventi renali e reazioni di fase acuta. In un altro studio sul tumore avanzato (non mammella) era solo non inferiore.",
    "livello": "umano",
    "fonti": [
     {
@@ -380,8 +394,8 @@
   },
   {
    "nome": "Osteoclasti (bisfosfonati)",
-   "testo": "Bisfosfonati (come l'acido zoledronico): agiscono sull'attività degli osteoclasti. Nel trattamento adiuvante riducono le recidive ossee, con beneficio definito solo in donne in postmenopausa (RR 0,72); sulla ripresa complessiva del tumore il beneficio è al limite della significatività.",
-   "livello": "consolidato",
+   "testo": "Bisfosfonati (come l'acido zoledronico): agiscono sull'attività degli osteoclasti. Nel trattamento adiuvante (meta-analisi di 18.766 donne) il beneficio è definito solo in postmenopausa: recidive ossee RR 0,72, ripresa complessiva RR 0,86, mortalità per carcinoma mammario RR 0,82. In tutte le donne insieme il beneficio sulla ripresa complessiva è al limite della significatività.",
+   "livello": "umano",
    "fonti": [
     {
      "tipo": "PMID",
@@ -541,7 +555,7 @@
     ]
    },
    {
-    "testo": "Trattamento adiuvante con denosumab nel carcinoma mammario precoce (D-CARE): nessuna differenza nella sopravvivenza libera da metastasi ossee (HR 0,97); osteonecrosi della mandibola 5% contro meno dell'1% e ipocalcemia 7% contro 4%.",
+    "testo": "Trattamento adiuvante con denosumab nel carcinoma mammario precoce (D-CARE): nessuna differenza nella sopravvivenza libera da metastasi ossee (HR 0,97; denosumab 120 mg ogni 3-4 settimane per 5 anni); osteonecrosi della mandibola 5% contro meno dell'1% e ipocalcemia 7% contro 4%.",
     "livello": "umano",
     "fonti": [
      {
@@ -554,7 +568,7 @@
     ]
    },
    {
-    "testo": "ABCSG-18 (donne in postmenopausa con inibitori dell'aromatasi, denosumab 60 mg): ritardo delle fratture cliniche (HR 0,50); a 8 anni vantaggio nella sopravvivenza libera da malattia (HR 0,83) e un vantaggio al limite per le metastasi ossee (HR 0,81; IC fino a 1,00).",
+    "testo": "ABCSG-18 (donne in postmenopausa con inibitori dell'aromatasi, denosumab 60 mg ogni 6 mesi, dose e schema diversi da D-CARE; si descrive, non si indica quale usare): ritardo delle fratture cliniche (HR 0,50); a 8 anni vantaggio nella sopravvivenza libera da malattia (HR 0,83) e un vantaggio al limite per le metastasi ossee (HR 0,81; IC fino a 1,00).",
     "livello": "umano",
     "fonti": [
      {
@@ -595,7 +609,7 @@
    },
    {
     "testo": "Una meta-analisi del solo zoledronato adiuvante: nessuna differenza nelle metastasi ossee (OR 0,94) né nella sopravvivenza libera da malattia, con un vantaggio nella sopravvivenza globale e meno fratture. Sulle metastasi ossee è discordante con AZURE e con la meta-analisi EBCTCG.",
-    "livello": "consolidato",
+    "livello": "umano",
     "fonti": [
      {
       "tipo": "PMID",
@@ -610,8 +624,8 @@
   "chimici": [],
   "biochimici": [
    {
-    "testo": "Il TGF-β rilasciato dalla matrice ossea durante il riassorbimento stimola le cellule tumorali a produrre fattori osteolitici.",
-    "livello": "consolidato",
+    "testo": "Il TGF-β rilasciato dalla matrice ossea durante il riassorbimento stimola le cellule tumorali a produrre fattori osteolitici (modello nato da dati animali e di laboratorio).",
+    "livello": "ipotesi",
     "fonti": [
      {
       "tipo": "PMID",
@@ -655,10 +669,11 @@
   "Gli studi su cui si basa il ciclo vizioso sono per lo più di animali e provetta, con linee cellulari (soprattutto MDA-MB-231). Quanto valga nelle donne è meno certo.",
   "Non si è trovata una prova umana che inibire TGF-β o PTHrP riduca le metastasi ossee mammarie: una sola ricerca fatta, da completare.",
   "Non trovati dati sul dolore osseo da metastasi in modelli mammari (i meccanismi con NGF/TNF vengono da un modello di tumore polmonare); non trovati dati su protoni/acidosi ed endotelina nel dolore.",
+  "Non cercati gli effetti indesiderati dei farmaci nelle metastasi già presenti oltre a quelli citati, né che cosa succede alle ossa quando si interrompe denosumab.",
   "Non è chiaro perché la sopravvivenza globale non migliora pur riducendo gli eventi scheletrici, né in chi funzioni davvero il beneficio adiuvante.",
   "Non letti i testi integrali: solo i riassunti. Non cercati: ruolo di HER2 e del carcinoma triplo negativo, radioterapia e radiofarmaci, immunoterapia, esercizio fisico (dati in Riposizionamento-: quasi solo prostata).",
-  "Le altre piattaforme (OncoPlatform, GalenicPlatform, Riposizionamento-, research-platform) hanno già materiale su RANKL, IL-8, COX-2/PGE2 e molecole naturali: qui le loro affermazioni non sono state riprese senza rilettura, e vanno confrontate in un secondo giro."
+  "Le altre piattaforme (OncoPlatform, GalenicPlatform, Riposizionamento-, research-platform, Revisioni-scientifiche; Manuale di Micologia senza materiale pertinente) hanno già materiale su RANKL, IL-8, COX-2/PGE2 e molecole naturali: non le ho riprese senza rilettura e vanno confrontate in un secondo giro. Il dato «esercizio nelle metastasi ossee: quasi solo prostata» è letto da Riposizionamento- e non riletto qui."
  ],
- "conclusioni": "Il quadro meglio sostenuto è un ciclo tra tumore e osso in cui RANKL e osteoclasti sono lo snodo con un effetto clinico documentato: nelle metastasi già presenti denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza migliorare la sopravvivenza. Fuori da questo snodo le prove diventano preclinici e a volte contraddittorie (via RANKL-indipendente, ruolo di TGF-β e PTHrP, uso adiuvante). La scheda descrive meccanismi e studi: non è un consiglio di cura.",
+ "conclusioni": "Il quadro meglio sostenuto è un ciclo tra tumore e osso in cui RANKL e osteoclasti sono lo snodo con un effetto clinico documentato: nelle metastasi già presenti denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza migliorare la sopravvivenza. Fuori da questo snodo molte prove sono precliniche, cioè di animali e provetta (via indipendente da RANKL, ruolo di TGF-β e PTHrP), mentre gli studi sull'uso adiuvante nell'uomo danno risultati discordanti. La scheda descrive meccanismi e studi: non è un consiglio di cura.",
  "note": "Informazioni bibliografiche da PubMed. Tre PMID cercati (21353695, 24434513, 24147253) sono stati scartati o ridimensionati: il primo riguarda la prostata, il secondo è ritrattato, il terzo è una rassegna narrativa."
 }
