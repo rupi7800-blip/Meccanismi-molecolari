@@ -1,0 +1,24 @@
+{
+  "id": "nome-scheda",
+  "titolo": "Titolo della scheda",
+  "domanda": "La domanda come è stata posta",
+  "tipo": "patologia",
+  "data": "2026-01-01",
+  "sintesi": "Due o tre righe con la risposta principale.",
+  "funzionamento_normale": [
+    { "testo": "Affermazione.", "livello": "ipotesi", "fonti": [] }
+  ],
+  "alterazione": [],
+  "catena": [
+    { "id": "p1", "passo": "Primo passaggio", "testo": "Che cosa succede.", "livello": "ipotesi", "fonti": [], "verso": ["p2"] },
+    { "id": "p2", "passo": "Secondo passaggio", "testo": "Che cosa succede.", "livello": "ipotesi", "fonti": [] }
+  ],
+  "precursori": [
+    { "nome": "Nome", "testo": "Ruolo.", "livello": "ipotesi", "fonti": [] }
+  ],
+  "bersagli": [],
+  "risultati": { "biologici": [], "fisiologici": [], "chimici": [], "biochimici": [] },
+  "lacune": ["Che cosa non si sa o non si è potuto controllare."],
+  "conclusioni": "",
+  "note": ""
+}

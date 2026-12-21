@@ -20,3 +20,12 @@
   Se il progetto è derivato da codice di terzi, non sovrascrivere la loro licenza: fermarsi e chiedere a Roberto.
 - Appena la licenza è inserita, confermare a Roberto in una riga: «Licenza ricevuta e inserita in <progetto>».
 - Non modificare, sostituire né togliere `LICENSE` senza richiesta esplicita di Roberto.
+
+# Progetto: Meccanismi molecolari
+
+- Piattaforma esplorativa a sole pagine (nessun server). Lingua italiana, parole italiane dove possibile.
+- Quando viene incollata una «RICHIESTA DI RICERCA», segui `docs/PROCEDURA.md`.
+- Le altre piattaforme di Roberto sono in **sola lettura**.
+- Prima di concludere: `python3 -m unittest discover tests` e `node tests/e2e.js <porta>`
+  (con `python3 -m http.server <porta>` attivo) senza errori.
+- Tenere aggiornati `STATO.md` e `DECISIONI.md`.
