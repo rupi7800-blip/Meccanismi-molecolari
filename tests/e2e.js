@@ -17,6 +17,13 @@ const { chromium } = require('playwright');
   await page.route('**/data/archivio.json', (r) => r.fulfill({ json: { schede: [prova] } }));
   await page.goto(base);
 
+  // Icone e file di installazione esistono davvero.
+  const collegati = await page.$$eval('link[rel*="icon"], link[rel="manifest"]', (l) => l.map((x) => x.href));
+  const manifesto = await (await page.request.get(base + 'manifest.webmanifest')).json();
+  for (const u of [...collegati, ...manifesto.icons.map((i) => base + i.src)]) {
+    assert.ok((await page.request.get(u)).ok(), 'manca ' + u);
+  }
+
   await page.fill('#domanda', 'perche');
   assert.strictEqual(await page.locator('#elenco .riga').count(), 1, 'ricerca senza accenti');
   await page.fill('#domanda', 'argomento assente');
