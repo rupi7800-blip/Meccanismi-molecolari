@@ -1,3 +1,588 @@
 {
- "schede": []
+ "schede": [
+  {
+   "id": "adattamento-muscolo-allenamento-di-forza",
+   "titolo": "Come si adatta un muscolo all'allenamento di forza",
+   "domanda": "Come si adatta un muscolo all'allenamento di forza",
+   "tipo": "azione",
+   "data": "2026-12-21",
+   "sintesi": "All'inizio la forza cresce soprattutto perché il sistema nervoso guida meglio il muscolo. Poi aumentano le dimensioni delle fibre: il carico meccanico è lo stimolo principale, la via mTORC1 fa crescere la sintesi di proteine più della degradazione, e contribuiscono ribosomi e cellule satelliti. Quale sensore trasformi la tensione in segnale non è ancora chiarito.",
+   "funzionamento_normale": [
+    {
+     "testo": "Il muscolo scheletrico è circa il 40% del peso corporeo e contiene il 50-75% delle proteine del corpo; la sua massa dipende dall'equilibrio tra sintesi e degradazione delle proteine, sensibile a nutrizione, ormoni, attività fisica e malattie. La contrazione nasce dall'accoppiamento tra eccitazione della fibra e scorrimento dei filamenti, sostenuto dal metabolismo energetico.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25294644",
+       "doi": "10.1007/s00223-014-9915-y",
+       "titolo": "Skeletal muscle: a brief review of structure and function (Frontera e Ochala, 2015)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1007/s00223-014-9915-y",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25294644/"
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "id": "carico",
+     "passo": "1. Il muscolo lavora contro un carico",
+     "verso": [
+      "sensore",
+      "nervi"
+     ],
+     "testo": "Il segnale meccanico è il candidato principale come stimolo della crescita. Il danno muscolare probabilmente non è indispensabile; il ruolo dei metaboliti si basa su prove indirette.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30335577",
+       "doi": "10.1152/japplphysiol.00685.2018",
+       "titolo": "Stimuli and sensors that initiate skeletal muscle hypertrophy following resistance exercise (Wackerhage e coll., 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/japplphysiol.00685.2018",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30335577/"
+      }
+     ]
+    },
+    {
+     "id": "nervi",
+     "passo": "2. Il sistema nervoso impara a guidare il muscolo",
+     "testo": "Nelle prime settimane la forza massima aumenta più di quanto spieghi la crescita del muscolo: cambiano reclutamento e frequenza di scarica delle unità motorie, e l'attivazione di muscoli sinergici e antagonisti.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "16129897",
+       "doi": "10.1139/h05-125",
+       "titolo": "Resistance training: cortical, spinal, and motor unit adaptations (Griffin e Cafarelli, 2005)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1139/h05-125",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/16129897/"
+      }
+     ]
+    },
+    {
+     "id": "sensore",
+     "passo": "3. La tensione viene percepita",
+     "verso": [
+      "pa",
+      "mtor"
+     ],
+     "testo": "Sensore proposto: filamina-C e BAG3. Altre candidate: deformazione del nucleo, costameri e integrine con la chinasi FAK, via della diacilglicerolo-chinasi ζ con acido fosfatidico. Nessuna è dimostrata come «il» sensore.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30335577",
+       "doi": "10.1152/japplphysiol.00685.2018",
+       "titolo": "Stimuli and sensors that initiate skeletal muscle hypertrophy following resistance exercise (Wackerhage e coll., 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/japplphysiol.00685.2018",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30335577/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "27909410",
+       "doi": "10.3389/fphys.2016.00547",
+       "titolo": "Mechanosensitive molecular networks involved in transducing resistance exercise-signals (Rindom e Vissing, 2016)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fphys.2016.00547",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27909410/"
+      }
+     ]
+    },
+    {
+     "id": "pa",
+     "passo": "4. Acido fosfatidico",
+     "testo": "In cellule muscolari di topo lo stiramento forma vescicole ricche di acido fosfatidico, dove mTOR viene richiamato e attivato.",
+     "livello": "provetta",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31139627",
+       "doi": "10.3389/fcell.2019.00078",
+       "titolo": "Mechanical stretch induces mTOR recruitment and activation... in muscle cell (Lin e Liu, 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fcell.2019.00078",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31139627/"
+      }
+     ]
+    },
+    {
+     "id": "mtor",
+     "passo": "5. Si attiva mTORC1",
+     "verso": [
+      "sintesi",
+      "ribosomi"
+     ],
+     "testo": "L'aumento di sintesi proteica guidato da mTORC1 è il meccanismo chiave, ma non l'unico. Nel topo l'attivazione acuta di mTORC1 da sovraccarico avviene anche senza Akt1, cioè senza dipendere dalla via classica IGF-1/Akt.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30335577",
+       "doi": "10.1152/japplphysiol.00685.2018",
+       "titolo": "Stimuli and sensors that initiate skeletal muscle hypertrophy following resistance exercise (Wackerhage e coll., 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/japplphysiol.00685.2018",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30335577/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "33038070",
+       "doi": "10.14814/phy2.14599",
+       "titolo": "Transient activation of mTORC1 signaling is independent of Akt1 regulation (Miyazaki e coll., 2020)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.14814/phy2.14599",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33038070/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "22171534",
+       "doi": "10.3109/10799893.2011.641978",
+       "titolo": "Mechanotransduction pathways in skeletal muscle hypertrophy (Yamada e coll., 2012)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3109/10799893.2011.641978",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/22171534/"
+      }
+     ]
+    },
+    {
+     "id": "sintesi",
+     "passo": "6. La sintesi supera di più la degradazione",
+     "verso": [
+      "crescita"
+     ],
+     "testo": "In persone non allenate, dopo una singola seduta la sintesi proteica muscolare era aumentata del 112% a 3 ore e del 34% ancora a 48 ore; aumentava anche la degradazione, ma meno. Il bilancio migliorava, restando però negativo a digiuno.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "9252485",
+       "doi": "10.1152/ajpendo.1997.273.1.E99",
+       "titolo": "Mixed muscle protein synthesis and breakdown after resistance exercise in humans (Phillips e coll., 1997)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/ajpendo.1997.273.1.E99",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/9252485/"
+      }
+     ]
+    },
+    {
+     "id": "ribosomi",
+     "passo": "7. Più ribosomi",
+     "verso": [
+      "crescita"
+     ],
+     "testo": "La produzione di nuovi ribosomi aumenta la capacità della fibra di fabbricare proteine.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30540235",
+       "doi": "10.1152/physiol.00034.2018",
+       "titolo": "Regulation of ribosome biogenesis in skeletal muscle hypertrophy (Figueiredo e McCarthy, 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/physiol.00034.2018",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30540235/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "37382939",
+       "doi": "10.1152/physrev.00039.2022",
+       "titolo": "Mechanisms of mechanical overload-induced skeletal muscle hypertrophy (Roberts e coll., 2023)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/physrev.00039.2022",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37382939/"
+      }
+     ]
+    },
+    {
+     "id": "satelliti",
+     "passo": "8. Intervengono le cellule satelliti",
+     "verso": [
+      "crescita"
+     ],
+     "testo": "Le cellule satelliti aggiungono nuclei alle fibre. Servono in alcuni modelli di crescita e non in altri: nel topo un gruppo ha visto che senza di esse l'ipertrofia delle fibre da sovraccarico non avviene, in contrasto con lavori precedenti.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27531949",
+       "doi": "10.1242/dev.134411",
+       "titolo": "Satellite cell depletion prevents fiber hypertrophy in skeletal muscle (Egner e coll., 2016)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1242/dev.134411",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27531949/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "33216041",
+       "doi": "10.3233/JND-200568",
+       "titolo": "Molecular mechanisms of skeletal muscle hypertrophy (Schiaffino e coll., 2021)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3233/JND-200568",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33216041/"
+      }
+     ]
+    },
+    {
+     "id": "crescita",
+     "passo": "9. Le fibre si ingrossano",
+     "testo": "Aumentano le dimensioni delle fibre, soprattutto di tipo II: in un esperimento di 8 settimane l'area delle fibre IIA è cresciuta lungo tutta la distribuzione, quella delle fibre I meno e in modo meno uniforme (17 uomini, analisi esplorativa).",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42514376",
+       "doi": "10.3390/nu18142307",
+       "titolo": "Intra-workout protein-carbohydrate co-ingestion... (Svensson e coll., 2026)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/nu18142307",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42514376/"
+      }
+     ]
+    }
+   ],
+   "precursori": [
+    {
+     "nome": "Aminoacidi dalle proteine alimentari",
+     "testo": "Nella meta-analisi di 49 studi, integrare proteine aumenta un poco forza e massa magra; oltre circa 1,6 g per kg al giorno di proteine totali non si vede guadagno ulteriore. L'effetto cala con l'età.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28698222",
+       "doi": "10.1136/bjsports-2017-097608",
+       "titolo": "Protein supplementation on resistance training-induced gains: meta-analysis (Morton e coll., 2018; con correzione pubblicata)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1136/bjsports-2017-097608",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+      }
+     ]
+    },
+    {
+     "nome": "Leucina",
+     "testo": "Nel topo l'esercizio rende mTORC1 più sensibile alla leucina per almeno 48 ore, nel muscolo soleo ma non nel tibiale anteriore né nel plantare.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36252815",
+       "doi": "10.1016/j.molmet.2022.101615",
+       "titolo": "Resistance exercise enhances long-term mTORC1 sensitivity to leucine (D'Hulst e coll., 2022)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.molmet.2022.101615",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36252815/"
+      }
+     ]
+    },
+    {
+     "nome": "Creatina",
+     "testo": "In una meta-analisi (12 studi, adulti sotto i 50 anni) creatina più forza dava 1,14 kg di massa magra in più rispetto alla sola forza. Un esperimento successivo, con 5 g al giorno e una fase iniziale di una settimana, non ha trovato guadagno aggiuntivo durante le 12 settimane di allenamento.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39074168",
+       "doi": "10.1519/JSC.0000000000004862",
+       "titolo": "The effect of creatine supplementation on resistance training-based changes to body composition (Desai e coll., 2024)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1519/JSC.0000000000004862",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39074168/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "40292479",
+       "doi": "10.3390/nu17061081",
+       "titolo": "The effect of creatine supplementation on lean body mass with and without resistance training (Desai e coll., 2025)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/nu17061081",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40292479/"
+      }
+     ]
+    },
+    {
+     "nome": "Collagene (per il tendine)",
+     "testo": "Collagene idrolizzato: in uomini di mezza età (20 persone) ha aumentato area e rigidità del tendine rotuleo; in giovani (39 persone) non ha dato vantaggi. Risultati discordanti.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40100255",
+       "doi": "10.1002/ejsc.12281",
+       "titolo": "Hydrolysed collagen supplementation enhances patellar tendon adaptations (Nulty e coll., 2025)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1002/ejsc.12281",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40100255/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "37436929",
+       "doi": "10.1249/MSS.0000000000003242",
+       "titolo": "The effect of specific bioactive collagen peptides on tendon remodeling (Balshaw e coll., 2023)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1249/MSS.0000000000003242",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37436929/"
+      }
+     ]
+    }
+   ],
+   "bersagli": [
+    {
+     "nome": "mTORC1",
+     "testo": "Complesso che regola sintesi delle proteine e produzione di ribosomi.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33216041",
+       "doi": "10.3233/JND-200568",
+       "titolo": "Molecular mechanisms of skeletal muscle hypertrophy (Schiaffino e coll., 2021)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3233/JND-200568",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33216041/"
+      },
+      {
+       "tipo": "PMID",
+       "id": "30335577",
+       "doi": "10.1152/japplphysiol.00685.2018",
+       "titolo": "Stimuli and sensors that initiate skeletal muscle hypertrophy following resistance exercise (Wackerhage e coll., 2019)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1152/japplphysiol.00685.2018",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30335577/"
+      }
+     ]
+    },
+    {
+     "nome": "Acido fosfatidico",
+     "testo": "L'acido fosfatidico prodotto dal carico può legarsi a mTOR e attivarlo. Che l'integrazione per bocca aiuti nell'uomo ha prove limitate.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26566242",
+       "doi": "10.1139/apnm-2015-0350",
+       "titolo": "The mechanistic and ergogenic effects of phosphatidic acid in skeletal muscle (Shad e coll., 2015)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1139/apnm-2015-0350",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26566242/"
+      }
+     ]
+    },
+    {
+     "nome": "Integrine e FAK",
+     "testo": "Via proposta: integrina, chinasi FAK, TSC2, Rheb, fino a mTORC1.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27909410",
+       "doi": "10.3389/fphys.2016.00547",
+       "titolo": "Mechanosensitive molecular networks involved in transducing resistance exercise-signals (Rindom e Vissing, 2016)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fphys.2016.00547",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27909410/"
+      }
+     ]
+    },
+    {
+     "nome": "Miostatina e recettore ActRIIB",
+     "testo": "Freno della massa muscolare; nel topo bloccare il suo recettore (ActRIIB), per esempio con follistatina, aumenta molto il muscolo. Questo non dimostra quanto pesi nell'allenamento umano.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11459935",
+       "doi": "10.1073/pnas.151270098",
+       "titolo": "Regulation of myostatin activity and muscle growth (Lee e McPherron, 2001)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1073/pnas.151270098",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/11459935/"
+      }
+     ]
+    },
+    {
+     "nome": "Regolatori della trascrizione",
+     "testo": "Fattori di trascrizione e coattivatori che favoriscono la crescita delle fibre: MEF2, SRF, PGC-1α4, YAP.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33216041",
+       "doi": "10.3233/JND-200568",
+       "titolo": "Molecular mechanisms of skeletal muscle hypertrophy (Schiaffino e coll., 2021)",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3233/JND-200568",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33216041/"
+      }
+     ]
+    }
+   ],
+   "risultati": {
+    "biologici": [
+     {
+      "testo": "Il gene della miosina IIX si spegne rapidamente dopo sedute pesanti e resta spento almeno 4 giorni, mentre cresce l'espressione della IIA (5 persone).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "28508505",
+        "doi": "10.1111/sms.12914",
+        "titolo": "Rapid switch-off of the human myosin heavy chain IIX gene (Andersen e Gruschy-Knudsen, 2018)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1111/sms.12914",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28508505/"
+       }
+      ]
+     },
+     {
+      "testo": "Dopo 8 settimane le fibre IIX e quelle miste IIA/IIX diminuiscono (17 uomini).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "42514376",
+        "doi": "10.3390/nu18142307",
+        "titolo": "Intra-workout protein-carbohydrate co-ingestion... (Svensson e coll., 2026)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.3390/nu18142307",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42514376/"
+       }
+      ]
+     }
+    ],
+    "fisiologici": [
+     {
+      "testo": "La frequenza massima di scarica delle unità motorie aumenta: dopo 6 settimane del 15% nei giovani e del 49% negli anziani, che partivano più bassi (8 e 7 persone).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "15699535",
+        "doi": "10.1093/gerona/59.12.1334",
+        "titolo": "Training-related adaptations in motor unit discharge rate in young and older adults (Kamen e Knight, 2004)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1093/gerona/59.12.1334",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15699535/"
+       }
+      ]
+     },
+     {
+      "testo": "Nelle donne in postmenopausa con poca massa ossea, 8 mesi di forza ad alta intensità e impatti, sorvegliati, hanno migliorato la densità della colonna lombare e la funzione fisica.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "28975661",
+        "doi": "10.1002/jbmr.3284",
+        "titolo": "LIFTMOR randomized controlled trial (Watson e coll., 2018; con correzione pubblicata)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1002/jbmr.3284",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28975661/"
+       }
+      ]
+     },
+     {
+      "testo": "Negli anziani la forza progressiva aumenta forza delle gambe e densità ossea di femore e anca (più sicura la prima); sulla colonna lombare l'effetto sull'osso non è dimostrato.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "35608815",
+        "doi": "10.1007/s40279-022-01675-2",
+        "titolo": "Progressive resistance training... strength and bone mineral density in older adults (O'Bryan e coll., 2022)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1007/s40279-022-01675-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35608815/"
+       }
+      ]
+     },
+     {
+      "testo": "Secondo una rassegna può migliorare la sensibilità all'insulina e aumentare il trasportatore del glucosio GLUT4.",
+      "livello": "consolidato",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "22777332",
+        "doi": "10.1249/JSR.0b013e31825dabb8",
+        "titolo": "Resistance training is medicine (Westcott, 2012)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1249/JSR.0b013e31825dabb8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22777332/"
+       }
+      ]
+     }
+    ],
+    "chimici": [
+     {
+      "testo": "Dopo 5 mesi le riserve a riposo nel tricipite sono aumentate: creatina +39%, fosfocreatina +22%, ATP +18%, glicogeno +66% (9 persone, studio del 1977).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "908686",
+        "doi": "10.1152/jappl.1977.43.4.700",
+        "titolo": "Biochemical adaptation of human skeletal muscle to heavy resistance training (MacDougall e coll., 1977)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1152/jappl.1977.43.4.700",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/908686/"
+       }
+      ]
+     }
+    ],
+    "biochimici": [
+     {
+      "testo": "Una rassegna del 2005 riteneva i picchi di ormoni dopo la seduta importanti per la crescita.",
+      "livello": "consolidato",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "15831061",
+        "doi": "10.2165/00007256-200535040-00004",
+        "titolo": "Hormonal responses and adaptations to resistance exercise and training (Kraemer e Ratamess, 2005)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.2165/00007256-200535040-00004",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15831061/"
+       }
+      ]
+     },
+     {
+      "testo": "Studi successivi ridimensionano l'idea: far salire molto gli ormoni con esercizi per le gambe non ha aumentato crescita né forza delle braccia (12 uomini); in 56 uomini i picchi avevano legami deboli o assenti con i guadagni, e nessuno con la forza.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "19910330",
+        "doi": "10.1152/japplphysiol.01147.2009",
+        "titolo": "Elevations in ostensibly anabolic hormones... enhance neither hypertrophy nor strength (West e coll., 2010)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1152/japplphysiol.01147.2009",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19910330/"
+       },
+       {
+        "tipo": "PMID",
+        "id": "22105707",
+        "doi": "10.1007/s00421-011-2246-z",
+        "titolo": "Associations of exercise-induced hormone profiles and gains in strength and hypertrophy (West e Phillips, 2012)",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1007/s00421-011-2246-z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22105707/"
+       }
+      ]
+     }
+    ]
+   },
+   "lacune": [
+    "Quale sia il sensore che trasforma la tensione meccanica in segnale di crescita non è noto.",
+    "Quanto pesino nell'uomo cellule satelliti e miostatina durante un normale programma di allenamento resta da chiarire.",
+    "Molti dati molecolari vengono da topi o cellule; diversi studi sull'uomo hanno pochissimi partecipanti.",
+    "Non approfonditi in questa scheda: vie della degradazione proteica (ubiquitina, autofagia), enzimi energetici, titina, architettura del muscolo, differenze tra uomini e donne.",
+    "Le fonti segnate «verificata» sono state rilette nel riassunto su PubMed, non nel testo integrale."
+   ],
+   "conclusioni": "Il dato più solido è la sequenza: miglior guida nervosa all'inizio, poi crescita delle fibre sostenuta da carico meccanico, mTORC1 e sintesi proteica. Il punto più incerto è il primo anello molecolare, cioè come la cellula «sente» il carico. Questa scheda descrive meccanismi: non è un programma di allenamento né un consiglio su integratori.",
+   "note": "Informazioni bibliografiche da PubMed."
+  }
+ ]
 }

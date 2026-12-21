@@ -20,7 +20,7 @@ CAMPI = {"id", "titolo", "domanda", "tipo", "data", "sintesi", "catena", "risult
          "conclusioni", "note", *ELENCHI}
 CAMPI_VOCE = {"nome", "testo", "livello", "fonti"}
 CAMPI_PASSO = {"id", "passo", "verso"} | CAMPI_VOCE
-CAMPI_FONTE = {"tipo", "id", "titolo", "verificata", "url"}
+CAMPI_FONTE = {"tipo", "id", "titolo", "verificata", "url", "doi", "url_doi"}
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FONTI = {
     "PMID": (r"\d{1,9}", "https://pubmed.ncbi.nlm.nih.gov/{}/"),
@@ -70,6 +70,7 @@ def controlla_fonte(f, dove, errori):
         errori.append(f"{dove}: fonte non è un oggetto")
         return
     f.pop("url", None)
+    f.pop("url_doi", None)
     campi_ignoti(f, CAMPI_FONTE, f"{dove}: fonte", errori)
     tipo, ident = f.get("tipo"), f.get("id", "")
     if not isinstance(tipo, str) or tipo not in FONTI:
@@ -82,6 +83,13 @@ def controlla_fonte(f, dove, errori):
         errori.append(f"{dove}: 'verificata' deve essere vero o falso")
     elif f["verificata"] and not ident.strip():
         errori.append(f"{dove}: fonte verificata senza identificativo")
+    doi = f.get("doi", "")
+    if doi:
+        forma_doi, indirizzo_doi = FONTI["DOI"]
+        if not isinstance(doi, str) or not re.fullmatch(forma_doi, doi, re.ASCII):
+            errori.append(f"{dove}: DOI non valido: {doi!r}")
+        else:
+            f["url_doi"] = indirizzo_doi.format(quote(doi, safe="/()-._;:"))
     forma, indirizzo = FONTI[tipo]
     if ident and forma:
         if not re.fullmatch(forma, ident, re.ASCII):

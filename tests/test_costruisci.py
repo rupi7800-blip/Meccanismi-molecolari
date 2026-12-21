@@ -43,6 +43,14 @@ class Controlli(unittest.TestCase):
         self.s["precursori"][0]["fonti"][0]["id"] = "abc"
         self.assertIn("non valido", self.errori())
 
+    def test_doi_accanto_al_pmid(self):
+        f = self.s["precursori"][0]["fonti"][0]
+        f.update(id="1", doi="10.1000/prova")
+        self.assertEqual(self.errori(), "")
+        self.assertEqual(f["url_doi"], "https://doi.org/10.1000/prova")
+        f["doi"] = "sbagliato"
+        self.assertIn("DOI non valido", self.errori())
+
     def test_cifre_non_latine(self):
         self.s["precursori"][0]["fonti"][0]["id"] = "\u0661\u0662"
         self.assertIn("non valido", self.errori())

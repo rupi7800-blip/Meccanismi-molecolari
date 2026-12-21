@@ -47,9 +47,12 @@ function disegnaElenco() {
 
 function fonte(f) {
   const nome = `${f.tipo} ${f.id || 'fonte non reperita'}`;
-  const indirizzo = /^https?:\/\//i.test(f.url || '') ? f.url : null;
+  const collega = (indirizzo, testo) => (/^https?:\/\//i.test(indirizzo || '')
+    ? el('a', { href: indirizzo, target: '_blank', rel: 'noopener noreferrer' }, testo) : testo);
   return el('li', {},
-    indirizzo ? el('a', { href: indirizzo, target: '_blank', rel: 'noopener noreferrer' }, nome) : nome,
+    collega(f.url, nome),
+    f.url_doi ? ' · ' : '',
+    f.url_doi ? collega(f.url_doi, 'DOI') : '',
     f.titolo ? ` — ${f.titolo} ` : ' ',
     el('span', { class: f.verificata ? 'si' : 'no' }, f.verificata ? 'verificata' : 'non verificata'));
 }
