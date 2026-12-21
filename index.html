@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meccanismi molecolari</title>
+<meta name="description" content="Piattaforma esplorativa: meccanismi, precursori, bersagli ed effetti, con fonti e livelli di prova.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="#">Meccanismi molecolari</a></h1>
+  <p>Come funziona, per quali passaggi, su quali bersagli e con quali effetti.</p>
+</header>
+<main>
+  <section id="ricerca">
+    <form id="modulo">
+      <label for="domanda">Che cosa vuoi esplorare?</label>
+      <input id="domanda" type="search" required maxlength="300" placeholder="Una patologia, un movimento, una sostanza…" autocomplete="off">
+      <div class="scelte">
+        <label>Tipo
+          <select id="tipo">
+            <option value="patologia">Patologia</option>
+            <option value="azione">Azione o movimento</option>
+            <option value="sostanza">Sostanza o molecola</option>
+            <option value="altro">Altro</option>
+          </select>
+        </label>
+        <label>Approfondimento
+          <select id="profondita">
+            <option value="completa">Completo</option>
+            <option value="rapida">Rapido</option>
+          </select>
+        </label>
+      </div>
+      <label for="note">Che cosa ti interessa in particolare (facoltativo)</label>
+      <textarea id="note" rows="2" maxlength="1000"></textarea>
+      <button type="submit">Prepara la richiesta per Claude</button>
+    </form>
+
+    <div id="richiesta" hidden>
+      <h2>Richiesta pronta</h2>
+      <p>Copiala e incollala in una sessione di Claude Code su Meccanismi-molecolari.</p>
+      <textarea id="testo" rows="14" readonly aria-label="Testo della richiesta"></textarea>
+      <button id="copia" type="button">Copia la richiesta</button>
+      <span id="esito" role="status" aria-live="polite"></span>
+    </div>
+
+    <h2 id="titolo-elenco">Schede</h2>
+    <div id="elenco"></div>
+  </section>
+  <article id="scheda" hidden></article>
+</main>
+<footer>
+  <p>Contenuti di esplorazione e studio: non sono indicazioni di cura e non sostituiscono un professionista.</p>
+  <p>Autore: rupi7800-blip · uso privato (vedi <a href="LICENSE">licenza</a>).</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
