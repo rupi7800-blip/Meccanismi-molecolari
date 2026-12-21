@@ -1,0 +1,664 @@
+{
+ "id": "carcinoma-mammario-metastasi-ossee",
+ "titolo": "Carcinoma mammario con metastasi ossee",
+ "domanda": "Carcinoma mammario con metastasi ossee",
+ "tipo": "patologia",
+ "data": "2026-12-21",
+ "sintesi": "Nell'osso le cellule del tumore mammario e le cellule dell'osso si alimentano a vicenda: il tumore produce fattori (PTHrP, IL-8, IL-11, IL-6) che spingono la distruzione dell'osso da parte degli osteoclasti, e l'osso distrutto libera TGF-β e altri fattori che fanno crescere il tumore. Questo schema («ciclo vizioso») nasce soprattutto da modelli animali e di laboratorio. Nelle persone con metastasi già presenti, denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza cambiare la sopravvivenza (non si sono letti confronti con nessun trattamento). Nella prevenzione dopo l'intervento i risultati sono discordanti.",
+ "funzionamento_normale": [
+  {
+   "testo": "L'osso si rinnova di continuo: gli osteoclasti riassorbono osso vecchio, poi una fase di inversione prepara la superficie e gli osteoblasti depongono osso nuovo fino a riempire il vuoto. Riassorbimento e formazione sono strettamente accoppiati.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "17308163",
+     "doi": "10.1196/annals.1365.035",
+     "titolo": "Bone remodeling (Hadjidakis e Androulakis, 2006)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "29368538",
+     "doi": "10.1177/0004563218759371",
+     "titolo": "The bone remodelling cycle (Kenkre e Bassett, 2018)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "testo": "Il sistema RANKL/RANK/OPG regola la formazione degli osteoclasti: RANKL è il ligando necessario, RANK è il suo recettore sull'osteoclasta o sul suo precursore, l'osteoprotegerina (OPG) è un recettore «esca» che lega RANKL.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "33389131",
+     "doi": "10.1007/s00774-020-01175-1",
+     "titolo": "Discovery of the RANKL/RANK/OPG system (Yasuda, 2021)",
+     "verificata": true
+    }
+   ]
+  }
+ ],
+ "alterazione": [
+  {
+   "testo": "Nel carcinoma mammario avanzato le metastasi ossee sono presenti nell'80% dei pazienti, per lo più osteolitiche (distruggono l'osso), ma possono essere osteoblastiche (producono osso) o miste. Sono causa di dolore, fratture e altre complicazioni scheletriche.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "16025223",
+     "doi": "10.1007/s10911-005-5399-8",
+     "titolo": "Breast cancer metastasis to bone: mechanisms of osteolysis and implications for therapy (Kozlow e Guise, 2005)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "15807924",
+     "doi": "10.3816/cbc.2005.s.004",
+     "titolo": "Molecular mechanisms of breast cancer metastases to bone (Guise e coll., 2005)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "testo": "Nelle metastasi ossee la distruzione e la formazione di osso diventano disordinate.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "16025223",
+     "doi": "10.1007/s10911-005-5399-8",
+     "titolo": "Breast cancer metastasis to bone: mechanisms of osteolysis and implications for therapy (Kozlow e Guise, 2005)",
+     "verificata": true
+    }
+   ]
+  }
+ ],
+ "catena": [
+  {
+   "id": "arrivo",
+   "passo": "1. Arrivo e insediamento nell'osso",
+   "verso": [
+    "dormienza",
+    "fattori"
+   ],
+   "testo": "Le cellule tumorali raggiungono l'osso. CXCL12 (SDF-1) prodotto dall'osso e il recettore CXCR4 sulle cellule tumorali, insieme a E-selectina, sono indicati come importanti per l'arrivo e l'insediamento. Il ruolo specifico nella mammella è proposto, non provato in modo diretto.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "39699130",
+     "doi": "10.1530/ERC-24-0294",
+     "titolo": "Bone metastasis in endocrine-related cancer (Duong e coll., 2025)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "16025223",
+     "doi": "10.1007/s10911-005-5399-8",
+     "titolo": "Breast cancer metastasis to bone: mechanisms of osteolysis and implications for therapy (Kozlow e Guise, 2005)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "dormienza",
+   "passo": "2. Dormienza e risveglio",
+   "verso": [
+    "fattori"
+   ],
+   "testo": "Alcune cellule restano quiescenti e si risvegliano anni dopo: nel topo la microvascolatura stabile mantiene la quiescenza delle cellule (con trombospondina-1), mentre i nuovi vasi in crescita avviano la ricrescita.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "23728425",
+     "doi": "10.1038/ncb2767",
+     "titolo": "The perivascular niche regulates breast tumour dormancy (Ghajar e coll., 2013)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "fattori",
+   "passo": "3. Il tumore produce fattori osteolitici",
+   "verso": [
+    "rankl",
+    "indip"
+   ],
+   "testo": "Le cellule tumorali producono PTHrP; nel topo la neutralizzazione di PTHrP potrebbe ridurre le lesioni (l'abstract dice «may»). Accanto a PTHrP contribuiscono IL-11, IL-8 e IL-6: in provetta, con terreni condizionati da linee di cellule tumorali, un anticorpo contro IL-8 ha ridotto di circa il 60% la formazione di osteoclasti, in un sistema che non passava da RANKL.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "8833902",
+     "doi": "10.1172/JCI118947",
+     "titolo": "Evidence for a causal role of parathyroid hormone-related protein in the pathogenesis of human breast cancer-mediated osteolysis (Guise e coll., 1996)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "16322249",
+     "doi": "10.1158/0008-5472.CAN-05-2630",
+     "titolo": "IL-8 e osteolisi indipendente da RANKL (Bendre e coll., 2005)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "16025223",
+     "doi": "10.1007/s10911-005-5399-8",
+     "titolo": "Breast cancer metastasis to bone: mechanisms of osteolysis and implications for therapy (Kozlow e Guise, 2005)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "26838548",
+     "doi": "10.1126/scisignal.aad3210",
+     "titolo": "ABL kinases e osteolisi mammaria (Wang e coll., 2016)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "rankl",
+   "passo": "4. RANKL attiva gli osteoclasti",
+   "verso": [
+    "osteolisi"
+   ],
+   "testo": "PTHrP aumenta RANKL sugli osteoblasti e sulle cellule stromali, e RANKL attiva gli osteoclasti. Nel topo i livelli di RANKL sono più alti nelle ossa con tumore e bloccare RANKL riduce il tumore nell'osso. L'abstract non precisa da quali cellule provenga il RANKL in eccesso. In un modello, una maggiore presenza di RANK sulle cellule tumorali aumentava la crescita nell'osso.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "17160709",
+     "doi": "10.1007/s10555-006-9035-x",
+     "titolo": "Breast cancer bone metastasis and current small therapeutics (Cicek e Oursler, 2006)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "18064531",
+     "doi": "10.1007/s10585-007-9127-1",
+     "titolo": "Inhibition of RANKL blocks skeletal tumor progression... (Canon e coll., 2008)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "24272640",
+     "doi": "10.1007/s10585-013-9624-3",
+     "titolo": "RANK expressed on breast cancer cells... (Blake e coll., 2014)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "indip",
+   "passo": "4 bis. Percorsi indipendenti da RANKL",
+   "verso": [
+    "osteolisi"
+   ],
+   "testo": "Via alternativa a RANKL: in modelli di tumore ER-positivo resistente a denosumab è stato descritto un asse CRKL/circCCDC50/NFATc1 che mantiene l'osteolisi nonostante il blocco di RANKL. Nell'uomo circa il 40% dei pazienti avrebbe lesioni in progressione sotto denosumab (dato dell'abstract). Il meccanismo è stato visto in modelli cellulari e murini.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "42138086",
+     "doi": "10.1172/JCI199285",
+     "titolo": "Targeting RANKL-independent osteoclastogenesis overcomes denosumab resistance (Lin e coll., 2026)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "osteolisi",
+   "passo": "5. L'osso viene distrutto",
+   "verso": [
+    "tgfb",
+    "eventi"
+   ],
+   "testo": "Gli osteoclasti riassorbono l'osso; le metastasi sono per lo più osteolitiche.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "16025223",
+     "doi": "10.1007/s10911-005-5399-8",
+     "titolo": "Breast cancer metastasis to bone: mechanisms of osteolysis and implications for therapy (Kozlow e Guise, 2005)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "14600590",
+     "doi": "10.1097/01.blo.0000093055.96273.69",
+     "titolo": "Transforming growth factor-beta in osteolytic breast cancer bone metastases (Guise e Chirgwin, 2003)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "tgfb",
+   "passo": "6. Il TGF-β libero chiude il ciclo",
+   "verso": [
+    "fattori"
+   ],
+   "testo": "Dalla matrice ossea che si dissolve si libera TGF-β, che stimola le cellule tumorali a produrre ancora PTHrP e altri fattori osteolitici: il ciclo si richiude. Il modello è il più accreditato ma gli autori lo definiscono un'ipotesi.",
+   "livello": "ipotesi",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "20699127",
+     "doi": "10.1016/j.bone.2010.08.004",
+     "titolo": "TGF-β in cancer and bone: implications for treatment of bone metastases (Juárez e Guise, 2011)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "17160709",
+     "doi": "10.1007/s10555-006-9035-x",
+     "titolo": "Breast cancer bone metastasis and current small therapeutics (Cicek e Oursler, 2006)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "14600590",
+     "doi": "10.1097/01.blo.0000093055.96273.69",
+     "titolo": "Transforming growth factor-beta in osteolytic breast cancer bone metastases (Guise e Chirgwin, 2003)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "id": "eventi",
+   "passo": "7. Conseguenze per la persona",
+   "testo": "Complicazioni scheletriche: fratture patologiche, compressione del midollo spinale, necessità di radioterapia o chirurgia sull'osso. Nello studio di confronto fra denosumab e acido zoledronico erano l'esito principale.",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "21060033",
+     "doi": "10.1200/JCO.2010.29.7101",
+     "titolo": "Denosumab vs zoledronic acid in advanced breast cancer (Stopeck e coll., 2010)",
+     "verificata": true
+    }
+   ]
+  }
+ ],
+ "precursori": [
+  {
+   "nome": "Tumore ER-positivo e ossotropismo",
+   "testo": "Il tumore con recettori degli estrogeni (ER) positivo ha maggiore incidenza di metastasi ossee negli stadi avanzati: riportato >87% contro <56% per ER-negativi. In un modello, cellule ER-positive «ossotrope» secernono IBSP e miR-19a, che attirano osteoclasti e ne stimolano la formazione.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "34465793",
+     "doi": "10.1038/s41467-021-25473-y",
+     "titolo": "Exosomal miR-19a and IBSP... ER-positive breast cancer (Wu e coll., 2021)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "CXCL12, CXCR4, E-selectina",
+   "testo": "Nelle rassegne CXCL12/CXCR4, E-selectina e fattori di dormienza (ERK1/2, p38, TGF-β) compaiono tra i fattori per l'arrivo e il mantenimento delle cellule nell'osso.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "39699130",
+     "doi": "10.1530/ERC-24-0294",
+     "titolo": "Bone metastasis in endocrine-related cancer (Duong e coll., 2025)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Nicchia perivascolare (topo)",
+   "testo": "Nel topo la dormienza dipende dalla nicchia perivascolare.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "23728425",
+     "doi": "10.1038/ncb2767",
+     "titolo": "The perivascular niche regulates breast tumour dormancy (Ghajar e coll., 2013)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Dormienza e recidiva tardiva",
+   "testo": "Nell'uomo la recidiva ossea può comparire anni o decenni dopo l'eliminazione del tumore primario; i fattori che regolano ingresso e uscita dalla dormienza sono considerati ipotesi.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "32632400",
+     "doi": "10.1002/cnr2.1156",
+     "titolo": "Tumor dormancy in bone (Mayhew e coll., 2020)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Carenza di estrogeni da terapia",
+   "testo": "Una condizione a monte della fragilità ossea: gli inibitori dell'aromatasi aumentano le fratture rispetto al tamoxifene (6,4% contro 5,1%, RR 1,27) in donne in premenopausa con soppressione ovarica.",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "35123662",
+     "doi": "10.1016/S1470-2045(21)00758-0",
+     "titolo": "Aromatase inhibitors versus tamoxifen in premenopausal women (EBCTCG, 2022; con correzione pubblicata)",
+     "verificata": true
+    }
+   ]
+  }
+ ],
+ "bersagli": [
+  {
+   "nome": "RANKL",
+   "testo": "RANKL, bersaglio di denosumab (anticorpo). Nelle metastasi ossee mammarie denosumab ha ritardato il primo evento scheletrico più dell'acido zoledronico (HR 0,82) senza cambiare la sopravvivenza; è più frequente l'ipocalcemia. In un altro studio sul tumore avanzato (non mammella) era solo non inferiore.",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "21060033",
+     "doi": "10.1200/JCO.2010.29.7101",
+     "titolo": "Denosumab vs zoledronic acid in advanced breast cancer (Stopeck e coll., 2010)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "21343556",
+     "doi": "10.1200/JCO.2010.31.3304",
+     "titolo": "Denosumab vs acido zoledronico in tumori avanzati esclusi mammella e prostata (Henry e coll., 2011)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Osteoclasti (bisfosfonati)",
+   "testo": "Bisfosfonati (come l'acido zoledronico): agiscono sull'attività degli osteoclasti. Nel trattamento adiuvante riducono le recidive ossee, con beneficio definito solo in donne in postmenopausa (RR 0,72); sulla ripresa complessiva del tumore il beneficio è al limite della significatività.",
+   "livello": "consolidato",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "17160709",
+     "doi": "10.1007/s10555-006-9035-x",
+     "titolo": "Breast cancer bone metastasis and current small therapeutics (Cicek e Oursler, 2006)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "26211824",
+     "doi": "10.1016/S0140-6736(15)60908-4",
+     "titolo": "Adjuvant bisphosphonate treatment in early breast cancer (EBCTCG, 2015; con correzioni)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "PTHrP",
+   "testo": "PTHrP: nel topo, ipotesi di efficacia degli anticorpi neutralizzanti; non è diventato un farmaco con prove cliniche in questa scheda.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "8833902",
+     "doi": "10.1172/JCI118947",
+     "titolo": "Evidence for a causal role of parathyroid hormone-related protein in the pathogenesis of human breast cancer-mediated osteolysis (Guise e coll., 1996)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Catepsina K",
+   "testo": "Catepsina K (enzima osteoclastico): in donne con metastasi ossee odanacatib ha ridotto per 4 settimane il marcatore di riassorbimento quanto l'acido zoledronico, ma senza dati su eventi scheletrici (43 pazienti).",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "21147688",
+     "doi": "10.3816/CBC.2010.n.059",
+     "titolo": "Odanacatib vs acido zoledronico in metastasi ossee da carcinoma mammario (2010)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Src",
+   "testo": "Src: il dasatinib non ha dato risultati sufficienti per proseguire in donne con metastasi mammarie prevalentemente ossee, non selezionate per marcatori.",
+   "livello": "umano",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "27475087",
+     "doi": "10.1007/s10549-016-3911-z",
+     "titolo": "Dasatinib nel carcinoma mammario con metastasi prevalentemente ossee, SWOG S0622 (Schott e coll., 2016)",
+     "verificata": true
+    }
+   ]
+  },
+  {
+   "nome": "Bersagli preclinici",
+   "testo": "Altri bersagli solo preclinici: Notch3 (con Jagged1 dalle cellule ossee), ABL (via IL-6 e MMP1), LGR4 (RSPO2/RANKL), CARM1 nella resistenza a denosumab, IL-8, endotelina-1 nelle forme osteoblastiche. Nessuno è dimostrato nell'uomo.",
+   "livello": "animale",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "20651241",
+     "doi": "10.2353/ajpath.2010.090476",
+     "titolo": "Notch3 in breast cancer cell lines regulates osteoblast-cancer cell interactions (Zhang e coll., 2010)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "26838548",
+     "doi": "10.1126/scisignal.aad3210",
+     "titolo": "ABL kinases e osteolisi mammaria (Wang e coll., 2016)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "34847079",
+     "doi": "10.1172/JCI144579",
+     "titolo": "RSPO2 and RANKL signal through LGR4... (Yue e coll., 2022)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "42138086",
+     "doi": "10.1172/JCI199285",
+     "titolo": "Targeting RANKL-independent osteoclastogenesis overcomes denosumab resistance (Lin e coll., 2026)",
+     "verificata": true
+    },
+    {
+     "tipo": "PMID",
+     "id": "14600594",
+     "doi": "10.1097/01.blo.0000093047.96273.4e",
+     "titolo": "Mechanisms of osteoblastic metastases: role of endothelin-1 (Mohammad e Guise, 2003)",
+     "verificata": true
+    }
+   ]
+  }
+ ],
+ "risultati": {
+  "biologici": [
+   {
+    "testo": "Le metastasi non sono solo osteolitiche: la coespressione di fattori osteolitici e osteoblastici può produrre forme miste o aumentare l'osteolisi.",
+    "livello": "consolidato",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "15807924",
+      "doi": "10.3816/cbc.2005.s.004",
+      "titolo": "Molecular mechanisms of breast cancer metastases to bone (Guise e coll., 2005)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "Nel topo l'endotelina-1 prodotta dal tumore favorisce le metastasi osteoblastiche; il blocco dell'endotelina non ha agito sulle metastasi osteolitiche di una linea che non la produce.",
+    "livello": "animale",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "14600594",
+      "doi": "10.1097/01.blo.0000093047.96273.4e",
+      "titolo": "Mechanisms of osteoblastic metastases: role of endothelin-1 (Mohammad e Guise, 2003)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "Il blocco di RANKL ha ridotto la crescita nell'osso e migliorato la sopravvivenza in un modello murino di metastasi mammarie.",
+    "livello": "animale",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "18064531",
+      "doi": "10.1007/s10585-007-9127-1",
+      "titolo": "Inhibition of RANKL blocks skeletal tumor progression... (Canon e coll., 2008)",
+      "verificata": true
+     }
+    ]
+   }
+  ],
+  "fisiologici": [
+   {
+    "testo": "Metastasi già presenti: denosumab ha ritardato il primo evento scheletrico (HR 0,82) e gli eventi successivi (rapporto 0,77) più dell'acido zoledronico; sopravvivenza globale e progressione simili.",
+    "livello": "umano",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "21060033",
+      "doi": "10.1200/JCO.2010.29.7101",
+      "titolo": "Denosumab vs zoledronic acid in advanced breast cancer (Stopeck e coll., 2010)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "Trattamento adiuvante con denosumab nel carcinoma mammario precoce (D-CARE): nessuna differenza nella sopravvivenza libera da metastasi ossee (HR 0,97); osteonecrosi della mandibola 5% contro meno dell'1% e ipocalcemia 7% contro 4%.",
+    "livello": "umano",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "31806543",
+      "doi": "10.1016/S1470-2045(19)30687-4",
+      "titolo": "Adjuvant denosumab in early breast cancer, D-CARE (Coleman e coll., 2020)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "ABCSG-18 (donne in postmenopausa con inibitori dell'aromatasi, denosumab 60 mg): ritardo delle fratture cliniche (HR 0,50); a 8 anni vantaggio nella sopravvivenza libera da malattia (HR 0,83) e un vantaggio al limite per le metastasi ossee (HR 0,81; IC fino a 1,00).",
+    "livello": "umano",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "26040499",
+      "doi": "10.1016/S0140-6736(15)60995-3",
+      "titolo": "ABCSG-18: denosumab e fratture cliniche (Gnant e coll., 2015)",
+      "verificata": true
+     },
+     {
+      "tipo": "PMID",
+      "id": "38319865",
+      "doi": "10.1056/EVIDoa2200162",
+      "titolo": "Long-term outcomes of adjuvant denosumab, ABCSG-18 (Gnant e coll., 2022)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "AZURE (zoledronato adiuvante): nessuna differenza nel risultato principale a 59 mesi; a 84 mesi meno metastasi ossee come primo evento (HR 0,78); per le donne in menopausa da più di 5 anni, in un'analisi secondaria, anche un esito migliore.",
+    "livello": "umano",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "21995387",
+      "doi": "10.1056/NEJMoa1105195",
+      "titolo": "AZURE: zoledronato adiuvante (Coleman e coll., 2011)",
+      "verificata": true
+     },
+     {
+      "tipo": "PMID",
+      "id": "25035292",
+      "doi": "10.1016/S1470-2045(14)70302-X",
+      "titolo": "AZURE: follow-up a 84 mesi (Coleman e coll., 2014)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "Una meta-analisi del solo zoledronato adiuvante: nessuna differenza nelle metastasi ossee (OR 0,94) né nella sopravvivenza libera da malattia, con un vantaggio nella sopravvivenza globale e meno fratture. Sulle metastasi ossee è discordante con AZURE e con la meta-analisi EBCTCG.",
+    "livello": "consolidato",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "23404816",
+      "doi": "10.1634/theoncologist.2012-0261",
+      "titolo": "Adjuvant therapy with zoledronic acid in patients with breast cancer: a systematic review and meta-analysis (2013)",
+      "verificata": true
+     }
+    ]
+   }
+  ],
+  "chimici": [],
+  "biochimici": [
+   {
+    "testo": "Il TGF-β rilasciato dalla matrice ossea durante il riassorbimento stimola le cellule tumorali a produrre fattori osteolitici.",
+    "livello": "consolidato",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "20699127",
+      "doi": "10.1016/j.bone.2010.08.004",
+      "titolo": "TGF-β in cancer and bone: implications for treatment of bone metastases (Juárez e Guise, 2011)",
+      "verificata": true
+     },
+     {
+      "tipo": "PMID",
+      "id": "14600590",
+      "doi": "10.1097/01.blo.0000093055.96273.69",
+      "titolo": "Transforming growth factor-beta in osteolytic breast cancer bone metastases (Guise e Chirgwin, 2003)",
+      "verificata": true
+     }
+    ]
+   },
+   {
+    "testo": "Denosumab ha ridotto i marcatori del turnover osseo più dell'acido zoledronico. NTX e fosfatasi alcalina ossea (BSAP) basali e le loro variazioni possono servire alla prognosi in 234 pazienti trattati con acido zoledronico (studio osservazionale).",
+    "livello": "umano",
+    "fonti": [
+     {
+      "tipo": "PMID",
+      "id": "21060033",
+      "doi": "10.1200/JCO.2010.29.7101",
+      "titolo": "Denosumab vs zoledronic acid in advanced breast cancer (Stopeck e coll., 2010)",
+      "verificata": true
+     },
+     {
+      "tipo": "PMID",
+      "id": "25108081",
+      "doi": "10.1016/j.bone.2014.07.036",
+      "titolo": "Marcatori ossei e prognosi nelle metastasi ossee mammarie, ZOMAR (Barnadas e coll., 2014)",
+      "verificata": true
+     }
+    ]
+   }
+  ]
+ },
+ "lacune": [
+  "Gli studi su cui si basa il ciclo vizioso sono per lo più di animali e provetta, con linee cellulari (soprattutto MDA-MB-231). Quanto valga nelle donne è meno certo.",
+  "Non si è trovata una prova umana che inibire TGF-β o PTHrP riduca le metastasi ossee mammarie: una sola ricerca fatta, da completare.",
+  "Non trovati dati sul dolore osseo da metastasi in modelli mammari (i meccanismi con NGF/TNF vengono da un modello di tumore polmonare); non trovati dati su protoni/acidosi ed endotelina nel dolore.",
+  "Non è chiaro perché la sopravvivenza globale non migliora pur riducendo gli eventi scheletrici, né in chi funzioni davvero il beneficio adiuvante.",
+  "Non letti i testi integrali: solo i riassunti. Non cercati: ruolo di HER2 e del carcinoma triplo negativo, radioterapia e radiofarmaci, immunoterapia, esercizio fisico (dati in Riposizionamento-: quasi solo prostata).",
+  "Le altre piattaforme (OncoPlatform, GalenicPlatform, Riposizionamento-, research-platform) hanno già materiale su RANKL, IL-8, COX-2/PGE2 e molecole naturali: qui le loro affermazioni non sono state riprese senza rilettura, e vanno confrontate in un secondo giro."
+ ],
+ "conclusioni": "Il quadro meglio sostenuto è un ciclo tra tumore e osso in cui RANKL e osteoclasti sono lo snodo con un effetto clinico documentato: nelle metastasi già presenti denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza migliorare la sopravvivenza. Fuori da questo snodo le prove diventano preclinici e a volte contraddittorie (via RANKL-indipendente, ruolo di TGF-β e PTHrP, uso adiuvante). La scheda descrive meccanismi e studi: non è un consiglio di cura.",
+ "note": "Informazioni bibliografiche da PubMed. Tre PMID cercati (21353695, 24434513, 24147253) sono stati scartati o ridimensionati: il primo riguarda la prostata, il secondo è ritrattato, il terzo è una rassegna narrativa."
+}

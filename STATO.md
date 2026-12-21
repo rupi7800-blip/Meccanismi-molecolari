@@ -3,6 +3,7 @@
 ## Fatto
 - Fase 1: pagina con domanda, richiesta da copiare, ricerca nell'archivio, formato della scheda, controllo automatico, prove.
 - Fase 3: prima scheda (adattamento del muscolo all'allenamento di forza), fonti rilette nel riassunto e ricontrollate.
+- Seconda scheda: carcinoma mammario con metastasi ossee (38 fonti rilette sull'abstract, confermate da un secondo controllo indipendente).
 - Icona e installazione sulla schermata iniziale.
 
 ## Da fare
