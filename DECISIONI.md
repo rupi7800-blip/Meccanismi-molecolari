@@ -11,3 +11,5 @@
 | 2026-12-22 | PDF creati in anticipo da `scripts/pdf_scheda.py` (reportlab) e salvati in `reports/`, non nel browser | Il sito resta di sole pagine; il file è identico per tutti, si scarica anche da telefono e resta uguale finché la scheda non cambia |
 | 2026-12-22 | Carattere Liberation Sans, non incluso nel deposito | Copre accenti, lettere greche e frasi; si usa quello già installato e si dichiara in `requirements.txt` |
 | 2026-12-22 | I PDF sono ripetibili byte per byte | In git cambiano solo quando cambia la scheda |
+| 2026-12-22 | Niente elenco degli argomenti delle altre piattaforme (fase 2 annullata) | Roberto sceglie ogni argomento e, se vuole, la piattaforma da cui partire |
+| 2026-12-22 | Pubblicazione su `main` confermata | Richiesta di Roberto |
