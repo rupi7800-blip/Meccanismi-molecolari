@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Controlla le schede in data/schede/ e scrive data/archivio.json (l'unico file letto dalla pagina).
+"""Controlla le schede in data/schede/, crea il PDF di ciascuna in reports/ e scrive data/archivio.json
+(l'unico file letto dalla pagina).
 
-Uso: python3 scripts/costruisci.py [--radice PERCORSO]
+Uso: python3 scripts/costruisci.py [--radice PERCORSO] [--senza-pdf]
 """
 import argparse
 import json
@@ -169,7 +170,9 @@ def controlla(s, nome):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--radice", default=str(Path(__file__).resolve().parent.parent))
-    radice = Path(ap.parse_args(argv).radice)
+    ap.add_argument("--senza-pdf", action="store_true", help="non crea i PDF (le prove sull'archivio)")
+    a = ap.parse_args(argv)
+    radice = Path(a.radice)
     schede, errori = [], []
     for p in sorted((radice / "data" / "schede").glob("*.json")):
         try:
@@ -183,9 +186,18 @@ def main(argv=None):
         print("\n".join(errori), file=sys.stderr)
         return 1
     schede.sort(key=lambda s: (s["data"], s["id"]), reverse=True)
+    if not a.senza_pdf:
+        import pdf_scheda  # richiede reportlab: se manca, si ferma con un messaggio chiaro
+        cartella_pdf = radice / "reports"
+        for s in schede:
+            pdf_scheda.genera(s, cartella_pdf / f"{s['id']}.pdf")
+            s["pdf"] = f"reports/{s['id']}.pdf"
+        for vecchio in cartella_pdf.glob("*.pdf"):  # schede tolte: via anche il loro PDF
+            if vecchio.stem not in {s["id"] for s in schede}:
+                vecchio.unlink()
     (radice / "data" / "archivio.json").write_text(
         json.dumps({"schede": schede}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"ok: {len(schede)} schede")
+    print(f"ok: {len(schede)} schede" + ("" if a.senza_pdf else ", PDF creati"))
     return 0
 
 

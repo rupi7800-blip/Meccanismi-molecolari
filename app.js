@@ -79,10 +79,14 @@ function disegnaCatena(catena) {
 
 function disegnaScheda(s) {
   const elenco = (lista) => (lista || []).map((v) => voce(v, v.nome));
+  /* Il collegamento al PDF si accetta solo se è un file della cartella reports. */
+  const pdf = /^reports\/[a-z0-9-]+\.pdf$/.test(s.pdf || '')
+    ? [el('p', {}, el('a', { class: 'bottone', href: s.pdf, download: s.id + '.pdf' }, 'Scarica il PDF'))] : [];
   $('scheda').replaceChildren(
     el('p', {}, el('a', { href: '#' }, '← Tutte le schede')),
     el('h2', {}, s.titolo),
     el('p', { class: 'tenue' }, `${TIPI[s.tipo] || s.tipo} · ${s.data} · domanda: ${s.domanda}`),
+    ...pdf,
     el('p', {}, s.sintesi),
     ...parte('Funzionamento normale', elenco(s.funzionamento_normale)),
     ...parte('Che cosa si altera', elenco(s.alterazione)),

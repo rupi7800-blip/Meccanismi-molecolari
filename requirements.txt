@@ -1,0 +1,3 @@
+# Serve solo per creare i PDF (scripts/pdf_scheda.py). Il sito in sé non ha dipendenze.
+# reportlab: licenza BSD. Carattere: Liberation Sans (licenza SIL OFL), pacchetto fonts-liberation.
+reportlab>=4.0

@@ -26,6 +26,8 @@
 - Piattaforma esplorativa a sole pagine (nessun server). Lingua italiana, parole italiane dove possibile.
 - Quando viene incollata una «RICHIESTA DI RICERCA», segui `docs/PROCEDURA.md`.
 - Le altre piattaforme di Roberto sono in **sola lettura**.
+- Ogni scheda ha il suo PDF in `reports/<id>.pdf`, creato da `scripts/costruisci.py` (non a mano) con `scripts/pdf_scheda.py`;
+  serve `python3 -m pip install -r requirements.txt` e il carattere Liberation Sans. I PDF si committano insieme alla scheda.
 - Prima di concludere: `python3 -m unittest discover tests` e `node tests/e2e.js <porta>`
   (con `python3 -m http.server <porta>` attivo) senza errori.
 - Tenere aggiornati `STATO.md` e `DECISIONI.md`.

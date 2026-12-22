@@ -83,7 +83,7 @@ class Controlli(unittest.TestCase):
             cartella = Path(d) / "data" / "schede"
             cartella.mkdir(parents=True)
             (cartella / "nome-scheda.json").write_text(json.dumps(self.s), encoding="utf-8")
-            self.assertEqual(costruisci.main(["--radice", d]), 0)
+            self.assertEqual(costruisci.main(["--radice", d, "--senza-pdf"]), 0)
             arch = json.loads((Path(d) / "data" / "archivio.json").read_text(encoding="utf-8"))
             self.assertEqual([s["id"] for s in arch["schede"]], ["nome-scheda"])
 
