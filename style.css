@@ -24,3 +24,4 @@ button{font:inherit;font-weight:600;margin-top:12px;padding:10px 16px;border:0;b
 .fonti{font-size:.85rem;margin:6px 0 0;padding-left:18px;overflow-wrap:anywhere}
 .catena{list-style:none;padding:0}
 .catena>li+li::before{content:"↓";display:block;text-align:center;color:var(--forte);font-size:1.3rem;line-height:1;margin-bottom:8px}
+.bottone{display:inline-block;font-weight:600;padding:9px 16px;border-radius:7px;background:var(--forte);color:var(--suforte);text-decoration:none}

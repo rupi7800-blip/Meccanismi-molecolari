@@ -803,7 +803,8 @@
     "Le altre piattaforme (OncoPlatform, GalenicPlatform, Riposizionamento-, research-platform, Revisioni-scientifiche; Manuale di Micologia senza materiale pertinente) hanno già materiale su RANKL, IL-8, COX-2/PGE2 e molecole naturali: non le ho riprese senza rilettura e vanno confrontate in un secondo giro. Il dato «esercizio nelle metastasi ossee: quasi solo prostata» è letto da Riposizionamento- e non riletto qui."
    ],
    "conclusioni": "Il quadro meglio sostenuto è un ciclo tra tumore e osso in cui RANKL e osteoclasti sono lo snodo con un effetto clinico documentato: nelle metastasi già presenti denosumab ha ritardato le complicazioni scheletriche più dell'acido zoledronico, senza migliorare la sopravvivenza. Fuori da questo snodo molte prove sono precliniche, cioè di animali e provetta (via indipendente da RANKL, ruolo di TGF-β e PTHrP), mentre gli studi sull'uso adiuvante nell'uomo danno risultati discordanti. La scheda descrive meccanismi e studi: non è un consiglio di cura.",
-   "note": "Informazioni bibliografiche da PubMed. Tre PMID cercati (21353695, 24434513, 24147253) sono stati scartati o ridimensionati: il primo riguarda la prostata, il secondo è ritrattato, il terzo è una rassegna narrativa."
+   "note": "Informazioni bibliografiche da PubMed. Tre PMID cercati (21353695, 24434513, 24147253) sono stati scartati o ridimensionati: il primo riguarda la prostata, il secondo è ritrattato, il terzo è una rassegna narrativa.",
+   "pdf": "reports/carcinoma-mammario-metastasi-ossee.pdf"
   },
   {
    "id": "adattamento-muscolo-allenamento-di-forza",
@@ -1398,7 +1399,8 @@
     "Le fonti segnate «verificata» sono state rilette nel riassunto su PubMed, non nel testo integrale."
    ],
    "conclusioni": "La sequenza meglio sostenuta è: miglior guida nervosa all'inizio, poi crescita delle fibre legata al carico meccanico. Il ruolo di mTORC1 è ben documentato soprattutto da rassegne e animali; nell'uomo è misurato l'aumento della sintesi proteica. Il punto più incerto è il primo anello molecolare, cioè come la cellula «sente» il carico. Questa scheda descrive meccanismi: non è un programma di allenamento né un consiglio su integratori.",
-   "note": "Informazioni bibliografiche da PubMed."
+   "note": "Informazioni bibliografiche da PubMed.",
+   "pdf": "reports/adattamento-muscolo-allenamento-di-forza.pdf"
   }
  ]
 }
