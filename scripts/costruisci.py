@@ -109,7 +109,7 @@ def controlla(s, nome):
             errori.append(f"{nome}: campo obbligatorio mancante: {c}")
     if errori:
         return errori
-    if s["id"] != nome or not ID_RE.match(nome):
+    if s["id"] != nome or not ID_RE.fullmatch(nome):
         errori.append(f"{nome}: l'id deve essere minuscolo con trattini e uguale al nome del file")
     if s["tipo"] not in TIPI:
         errori.append(f"{nome}: tipo non valido ({s['tipo']!r})")
@@ -194,7 +194,12 @@ def main(argv=None):
             s["pdf"] = f"reports/{s['id']}.pdf"
         for vecchio in cartella_pdf.glob("*.pdf"):  # schede tolte: via anche il loro PDF
             if vecchio.stem not in {s["id"] for s in schede}:
+                print(f"tolgo {vecchio.name}: non c'è la scheda corrispondente")
                 vecchio.unlink()
+    else:  # prove senza PDF: il collegamento resta per i PDF già presenti
+        for s in schede:
+            if (radice / "reports" / f"{s['id']}.pdf").exists():
+                s["pdf"] = f"reports/{s['id']}.pdf"
     (radice / "data" / "archivio.json").write_text(
         json.dumps({"schede": schede}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"ok: {len(schede)} schede" + ("" if a.senza_pdf else ", PDF creati"))

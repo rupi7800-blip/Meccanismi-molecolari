@@ -46,7 +46,7 @@ function disegnaElenco() {
 }
 
 function fonte(f) {
-  const nome = `${f.tipo} ${f.id || 'fonte non reperita'}`;
+  const nome = f.id ? `${f.tipo} ${f.id}` : `${f.tipo}: fonte non reperita`;
   const collega = (indirizzo, testo) => (/^https?:\/\//i.test(indirizzo || '')
     ? el('a', { href: indirizzo, target: '_blank', rel: 'noopener noreferrer' }, testo) : testo);
   return el('li', {},

@@ -112,7 +112,9 @@ class Costruttore:
         chiave = (f.get("tipo"), f.get("id") or f.get("titolo") or "")
         if chiave not in self.numeri:
             self.numeri[chiave] = len(self.fonti) + 1
-            self.fonti.append(f)
+            self.fonti.append(dict(f))
+        elif not f.get("verificata"):  # stesso identificativo con stati diversi: si dichiara il più prudente
+            self.fonti[self.numeri[chiave] - 1]["verificata"] = False
         return self.numeri[chiave]
 
     def note(self, v):
@@ -179,7 +181,7 @@ class Costruttore:
         elementi += self.sezione("Precursori", voci("precursori"))
         elementi += self.sezione("Bersagli molecolari", voci("bersagli"))
         for campo, nome in RISULTATI:
-            elementi += self.sezione(f"Risultati {nome}", [self.voce(v) for v in s.get("risultati", {}).get(campo, [])])
+            elementi += self.sezione(f"Risultati {nome}", [self.voce(v, titolo=v.get("nome")) for v in s.get("risultati", {}).get(campo, [])])
         elementi += self.sezione("Che cosa non si sa", [Paragraph("• " + escape(x), st["punto"]) for x in s.get("lacune", [])])
         if s.get("conclusioni"):
             elementi += self.sezione("Conclusioni", [Paragraph(escape(s["conclusioni"]), st["testo"])])
