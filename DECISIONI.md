@@ -13,3 +13,6 @@
 | 2026-12-22 | I PDF sono ripetibili byte per byte | In git cambiano solo quando cambia la scheda |
 | 2026-12-22 | Niente elenco degli argomenti delle altre piattaforme (fase 2 annullata) | Roberto sceglie ogni argomento e, se vuole, la piattaforma da cui partire |
 | 2026-12-22 | Pubblicazione su `main` confermata | Richiesta di Roberto |
+| 2026-12-25 | Nella scheda sull'asma ogni frase cita le fonti che la sostengono per intero; le frasi che mescolavano più fonti sono state divise | Il primo controllo indipendente ha trovato «parziali» quasi metà delle frasi scritte in blocco |
+| 2026-12-25 | Per l'asma «verificata» significa: abstract riletto da due letture indipendenti e frase fedele all'abstract; i testi completi non sono stati letti | Limite dichiarato nelle lacune della scheda |
+| 2026-12-25 | Per l'asma si è proceduto senza ChEMBL (servizio fuori uso nella sessione) | Dichiarato nelle lacune; i bersagli vengono da PubMed |

@@ -6,6 +6,7 @@
 - Seconda scheda: carcinoma mammario con metastasi ossee (38 fonti rilette sull'abstract, confermate da un secondo controllo indipendente).
 - Icona e installazione sulla schermata iniziale.
 - PDF di ogni scheda: creato da `scripts/costruisci.py`, scaricabile dalla pagina.
+- Terza scheda: asma bronchiale (2026-12-25): 50 fonti PubMed, abstract letti da due letture indipendenti; frasi riscritte una per fonte. Mancano testi completi, ChEMBL, meccanismo normale del recettore dei glucocorticoidi e catena Gs-cAMP (vedi le lacune della scheda).
 
 ## Da fare
 - Fase 2 annullata: gli argomenti li sceglie Roberto di volta in volta, anche indicando la piattaforma da cui partire.

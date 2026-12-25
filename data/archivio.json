@@ -1,6 +1,985 @@
 {
  "schede": [
   {
+   "id": "asma",
+   "titolo": "Asma bronchiale",
+   "domanda": "Asma",
+   "tipo": "patologia",
+   "data": "2026-12-25",
+   "sintesi": "L'asma è una malattia infiammatoria cronica delle vie aeree. Nella forma meglio descritta, di tipo 2, stimoli come inquinanti e virus colpiscono l'epitelio bronchiale, che rilascia segnali d'allarme (TSLP, IL-33, IL-25). Questi attivano cellule Th2 e ILC2, che producono IL-4, IL-5 e IL-13: ne derivano IgE, eosinofili, muco e iperreattività dei bronchi. Con il tempo la parete si rimodella e una parte dell'ostruzione diventa fissa. Una quota di asma non è di tipo 2 ed è molto meno chiara. Anticorpi diretti contro IgE, IL-5, recettore di IL-5, recettore di IL-4 e TSLP hanno ridotto le riacutizzazioni in studi randomizzati su asma grave o da moderato a grave. Le fonti sono quasi tutte rassegne e abstract: vedi le lacune.",
+   "funzionamento_normale": [
+    {
+     "testo": "Nel polmone adulto la contrazione fasica del muscolo liscio bronchiale sembra assente: tono e flusso d'aria sono regolati da controllo nervoso e da fattori umorali.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31183836",
+       "doi": "10.1007/978-981-13-5895-1_16",
+       "titolo": "Regulation of Airway Smooth Muscle Contraction in Health and Disease.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1007/978-981-13-5895-1_16",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31183836/"
+      }
+     ]
+    },
+    {
+     "testo": "Secondo un documento di esperti, la salute dell'epitelio è uno stato di equilibrio in cui barriera epiteliale, attività immunitaria e dinamica muco-ciliare lavorano insieme.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42815780",
+       "doi": "10.1016/j.jaci.2026.09.019",
+       "titolo": "Restoring epithelial health in epithelial-driven disease through an early treat-to-target approach: Improving patient care toward clinical remission.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.jaci.2026.09.019",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42815780/"
+      }
+     ]
+    }
+   ],
+   "alterazione": [
+    {
+     "testo": "L'endotipo di tipo 2 comprende cellule T helper 2 (Th2), cellule linfoidi innate di tipo 2 (ILC2), cellule B che producono IgE ed eosinofili.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31703832",
+       "doi": "10.1016/j.smim.2019.101333",
+       "titolo": "Immunologic mechanisms in asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.smim.2019.101333",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31703832/"
+      }
+     ]
+    },
+    {
+     "testo": "IL-5 promuove l'infiammazione eosinofila; IL-13 e IL-4 sono coinvolte nella metaplasia delle cellule caliciformi e nell'iperreattività bronchiale.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37377958",
+       "doi": "10.3389/fimmu.2023.1149203",
+       "titolo": "T-helper cells and their cytokines in pathogenesis and treatment of asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fimmu.2023.1149203",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37377958/"
+      }
+     ]
+    },
+    {
+     "testo": "TSLP, IL-33 e IL-25 regolano un ampio spettro di cellule immunitarie innate e sono particolarmente potenti nell'attivare le ILC2.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30932910",
+       "doi": "10.1172/JCI124606",
+       "titolo": "Epithelial cell-derived cytokines: more than just signaling the alarm.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1172/JCI124606",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30932910/"
+      }
+     ]
+    },
+    {
+     "testo": "La forma «T2-bassa» è definita per esclusione (pochi eosinofili, FeNO basso, scarsa evidenza di infiammazione di tipo 2 classica). Nella pratica di routine non c'è ancora un biomarcatore positivo che identifichi i pazienti che rispondono al trattamento.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42619443",
+       "doi": "10.1080/02770903.2026.2721176",
+       "titolo": "T2-low asthma: mechanistic pathways, biomarkers, and emerging therapeutic strategies.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1080/02770903.2026.2721176",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42619443/"
+      }
+     ]
+    },
+    {
+     "testo": "Nell'asma grave IL-17 è alta nell'espettorato indotto e nelle biopsie bronchiali; la prospettiva ne discute le implicazioni per infiltrato di neutrofili, risposta agli steroidi e rimodellamento.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25162311",
+       "doi": "10.1164/rccm.201405-0859PP",
+       "titolo": "IL-17 in severe asthma. Where do we stand?",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1164/rccm.201405-0859PP",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25162311/"
+      }
+     ]
+    },
+    {
+     "testo": "Nel topo il ruolo di IL-33 dipende dall'età: il deficit di IL-33/ST2 aboliva l'asma allergico solo nei neonati, mentre negli adulti l'effetto era limitato (modello con ovalbumina).",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39134801",
+       "doi": "10.1038/s41423-024-01205-2",
+       "titolo": "IL-33 released during challenge phase regulates allergic asthma in an age-dependent way.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1038/s41423-024-01205-2",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39134801/"
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "id": "epitelio",
+     "passo": "1. Inquinanti e danno dell'epitelio",
+     "testo": "Gli inquinanti danneggiano la barriera epiteliale bronchiale, producono stress ossidativo e rilascio di alarmine: per questi punti esistono campioni di vie aeree umane e alcune esposizioni controllate. Inflammasoma NLRP3 e canali TRPA1/TRPV1 poggiano soprattutto su dati animali o in vitro.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43240518",
+       "doi": "10.1016/j.ecoenv.2026.121222",
+       "titolo": "Pollutant-induced airway epithelial injury in asthma: A narrative review of convergent innate immune, neuroimmune and epigenetic pathways and the strength of the evidence.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.ecoenv.2026.121222",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43240518/"
+      }
+     ],
+     "verso": [
+      "alarmine"
+     ]
+    },
+    {
+     "id": "virus",
+     "passo": "1b. Virus e riacutizzazione",
+     "testo": "Nella riacutizzazione virale la risposta infiammatoria è descritta come una cascata ordinata nel tempo che parte dall'epitelio delle vie aeree, con danno della barriera e rilascio di alarmine (IL-33, TSLP, IL-25).",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43180845",
+       "doi": "10.2147/JIR.S546311",
+       "titolo": "The Inflammatory Clock of Virus-Induced Asthma Exacerbation: From Epithelial Injury to Failed Resolution and Airway Memory.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.2147/JIR.S546311",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43180845/"
+      }
+     ],
+     "verso": [
+      "alarmine",
+      "memoria"
+     ]
+    },
+    {
+     "id": "memoria",
+     "passo": "1c. «Memoria» delle vie aeree (ipotesi)",
+     "testo": "Risoluzione incompleta dell'infiammazione e «memoria» delle vie aeree dopo l'infezione sono, secondo gli autori della rassegna, un'ipotesi e non un dato acquisito.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43180845",
+       "doi": "10.2147/JIR.S546311",
+       "titolo": "The Inflammatory Clock of Virus-Induced Asthma Exacerbation: From Epithelial Injury to Failed Resolution and Airway Memory.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.2147/JIR.S546311",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43180845/"
+      }
+     ]
+    },
+    {
+     "id": "alarmine",
+     "passo": "2. Alarmine TSLP, IL-33, IL-25",
+     "testo": "TSLP amplifica le risposte di tipo 2 dopo lo stimolo all'epitelio e attiva le ILC2; IL-33 è un segnale di pericolo rilasciato dal danno cellulare; IL-25 è prodotta soprattutto dalle cellule tuft.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42189350",
+       "doi": "10.1007/s11033-026-12005-4",
+       "titolo": "Epithelial alarmins TSLP, IL-33, and IL-25 in asthma pathogenesis: mechanistic roles and therapeutic implications.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1007/s11033-026-12005-4",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42189350/"
+      }
+     ],
+     "verso": [
+      "t2"
+     ]
+    },
+    {
+     "id": "t2",
+     "passo": "3. Th2, ILC2 e cellule T follicolari helper: IL-4, IL-5, IL-13",
+     "testo": "Le ILC2 e le cellule Th2 producono IL-4, IL-5 e IL-13; la IL-4 delle cellule T follicolari helper contribuisce al controllo della produzione di IgE.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37377958",
+       "doi": "10.3389/fimmu.2023.1149203",
+       "titolo": "T-helper cells and their cytokines in pathogenesis and treatment of asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fimmu.2023.1149203",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37377958/"
+      }
+     ],
+     "verso": [
+      "ige",
+      "eosinofili",
+      "muco"
+     ]
+    },
+    {
+     "id": "ige",
+     "passo": "4. IgE e mastociti",
+     "testo": "Le IgE si legano al recettore ad alta affinità FcεRI di mastociti e basofili; un antigene che le collega tra loro provoca degranulazione e rilascio di mediatori infiammatori.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39051334",
+       "doi": "10.3390/antib13030058",
+       "titolo": "A Comparison of Natural and Therapeutic Anti-IgE Antibodies.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/antib13030058",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39051334/"
+      }
+     ]
+    },
+    {
+     "id": "eosinofili",
+     "passo": "5. Eosinofili",
+     "testo": "Gli eosinofili sono cellule effettrici centrali nell'asma grave di tipo 2 alto: contribuiscono a infiammazione, danno epiteliale, tappi di muco e rimodellamento. IL-5 ne regola maturazione e sopravvivenza.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42613890",
+       "doi": "10.1080/02770903.2026.2721170",
+       "titolo": "Eosinophilic inflammation in severe asthma: Pathophysiology, clinical identification, and therapeutic implications.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1080/02770903.2026.2721170",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42613890/"
+      }
+     ],
+     "verso": [
+      "rimodella"
+     ]
+    },
+    {
+     "id": "muco",
+     "passo": "6. Muco e matrice",
+     "testo": "IL-4 e IL-13 contribuiscono al reclutamento degli eosinofili e all'iperplasia delle cellule caliciformi; IL-13 agisce direttamente su fibroblasti e cellule epiteliali, favorendo ipersecrezione di muco e deposito di matrice extracellulare.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40257546",
+       "doi": "10.1007/s12016-025-09045-2",
+       "titolo": "Targeting IL-13 and IL-4 in Asthma: Therapeutic Implications on Airway Remodeling in Severe Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1007/s12016-025-09045-2",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40257546/"
+      }
+     ],
+     "verso": [
+      "rimodella"
+     ]
+    },
+    {
+     "id": "leucotrieni",
+     "passo": "7. Leucotrieni cisteinilici",
+     "testo": "I leucotrieni cisteinilici C4, D4 ed E4 agiscono su recettori accoppiati a proteine G (CysLT); i recettori CysLT1 sono bersaglio di farmaci usati nell'asma.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37703990",
+       "doi": "10.1016/j.jbc.2023.105247",
+       "titolo": "Structural diversity of leukotriene G-protein coupled receptors.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.jbc.2023.105247",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37703990/"
+      }
+     ]
+    },
+    {
+     "id": "tono",
+     "passo": "8. Tono colinergico",
+     "testo": "L'innervazione colinergica contribuisce al tono vagale e alla secrezione di muco.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39676750",
+       "doi": "10.1111/all.16436",
+       "titolo": "The Bronchodilator and Anti-Inflammatory Effect of Long-Acting Muscarinic Antagonists in Asthma: An EAACI Position Paper.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1111/all.16436",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39676750/"
+      }
+     ]
+    },
+    {
+     "id": "meccanico",
+     "passo": "9. Stress meccanico (ipotesi)",
+     "testo": "L'epitelio può avviare il rimodellamento anche indipendentemente dall'infiammazione, in risposta allo stress meccanico presente durante la broncocostrizione. È una proposta di una rassegna.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38609094",
+       "doi": "10.1183/13993003.01619-2023",
+       "titolo": "Airway remodelling in asthma and the epithelium: on the edge of a new era.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1183/13993003.01619-2023",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38609094/"
+      }
+     ],
+     "verso": [
+      "rimodella"
+     ]
+    },
+    {
+     "id": "rimodella",
+     "passo": "10. Rimodellamento",
+     "testo": "Il rimodellamento comprende danno epiteliale, ipertrofia della muscolatura liscia, deposito di collagene e fibrosi sotto l'epitelio.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38003234",
+       "doi": "10.3390/ijms242216042",
+       "titolo": "Bronchial Asthma, Airway Remodeling and Lung Fibrosis as Successive Steps of One Process.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/ijms242216042",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38003234/"
+      }
+     ],
+     "verso": [
+      "fissa",
+      "fibrosi"
+     ]
+    },
+    {
+     "id": "fibrosi",
+     "passo": "10b. Fibrosi polmonare (ipotesi)",
+     "testo": "Una rassegna propone che la fibrosi polmonare sia una possibile conseguenza irreversibile dello stesso processo.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38003234",
+       "doi": "10.3390/ijms242216042",
+       "titolo": "Bronchial Asthma, Airway Remodeling and Lung Fibrosis as Successive Steps of One Process.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/ijms242216042",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38003234/"
+      }
+     ]
+    },
+    {
+     "id": "fissa",
+     "passo": "11. Ostruzione fissa e reversibile",
+     "testo": "Una parte dell'ostruzione è «fissa», dovuta a cambiamenti strutturali che non rispondono alle terapie attuali; un'altra parte è «reversibile».",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35950646",
+       "doi": "10.1111/all.15473",
+       "titolo": "Biologics and airway remodeling in severe asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1111/all.15473",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35950646/"
+      }
+     ]
+    }
+   ],
+   "precursori": [
+    {
+     "nome": "Locus 17q21 (ORMDL3, GSDMB): dato umano",
+     "testo": "Una meta-analisi di studi di associazione sull'intero genoma in portoricani ha trovato come unico locus con significatività sull'intero genoma il 17q21; varianti in IL1RL1, TSLP e GSDMB sono state replicate, non quelle in IL33.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28461288",
+       "doi": "10.1183/13993003.01505-2016",
+       "titolo": "A meta-analysis of genome-wide association studies of asthma in Puerto Ricans.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1183/13993003.01505-2016",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28461288/"
+      }
+     ]
+    },
+    {
+     "nome": "Locus 17q21 (ORMDL3, GSDMB): dato nel topo",
+     "testo": "Topi che esprimono livelli più alti di ORMDL3 o GSDMB umani hanno un fenotipo asmatico, con più iperreattività e più rimodellamento delle vie aeree, in assenza di infiammazione delle vie aeree.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28826527",
+       "doi": "10.1016/bs.ai.2017.06.001",
+       "titolo": "Chromosome 17q21 Genes ORMDL3 and GSDMB in Asthma and Immune Diseases.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/bs.ai.2017.06.001",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28826527/"
+      }
+     ]
+    },
+    {
+     "nome": "Ozono",
+     "testo": "Una rassegna riferisce evidenze emergenti secondo cui l'inalazione di ozono peggiora l'asma compromettendo la risposta ai glucocorticoidi.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33717165",
+       "doi": "10.3389/fimmu.2021.631092",
+       "titolo": "Ozone-Induced Oxidative Stress, Neutrophilic Airway Inflammation, and Glucocorticoid Resistance in Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3389/fimmu.2021.631092",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33717165/"
+      }
+     ]
+    },
+    {
+     "nome": "Obesità",
+     "testo": "Nell'analisi dei gruppi di controllo di 22 studi randomizzati (ORACLE2), la maggior parte dei pazienti con asma legata all'obesità aveva evidenza di infiammazione di tipo 2, pur con un modesto spostamento verso la forma T2-bassa.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43098163",
+       "doi": "10.1016/S2213-2600(26)00290-0",
+       "titolo": "Association of BMI with type 2 biomarkers, asthma burden, and severe asthma attack risk: an analysis of control groups of the ORACLE2 patient-level meta-analysis.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/S2213-2600(26)00290-0",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43098163/"
+      }
+     ]
+    }
+   ],
+   "bersagli": [
+    {
+     "nome": "IgE: meccanismo degli anti-IgE",
+     "testo": "Gli anticorpi anti-IgE come omalizumab interrompono il processo di attivazione mediato dalle IgE su mastociti e basofili.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39051334",
+       "doi": "10.3390/antib13030058",
+       "titolo": "A Comparison of Natural and Therapeutic Anti-IgE Antibodies.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.3390/antib13030058",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39051334/"
+      }
+     ]
+    },
+    {
+     "nome": "IgE (omalizumab)",
+     "testo": "Omalizumab, anticorpo anti-IgE, è stato valutato in uno studio randomizzato in doppio cieco contro placebo su 850 pazienti con asma allergico grave non controllato nonostante corticosteroidi inalatori ad alte dosi più β2-agonisti a lunga durata: in 48 settimane ha ridotto il tasso di esacerbazioni (0,66 contro 0,88 per paziente; P = 0,006, riduzione relativa del 25%). Numeri dell'abstract originale: per questo articolo PubMed segnala una correzione pubblicata nel 2019, di cui non abbiamo letto il contenuto e con cui non li abbiamo confrontati.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "21536936",
+       "doi": "10.7326/0003-4819-154-9-201105030-00002",
+       "titolo": "Omalizumab in severe allergic asthma inadequately controlled with standard therapy: a randomized trial.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.7326/0003-4819-154-9-201105030-00002",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/21536936/"
+      }
+     ]
+    },
+    {
+     "nome": "IL-5 (mepolizumab)",
+     "testo": "Mepolizumab, anticorpo anti-IL-5, ha ridotto le esacerbazioni rispetto al placebo in uno studio randomizzato in doppio cieco su asma eosinofilico grave con esacerbazioni ricorrenti.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25199059",
+       "doi": "10.1056/NEJMoa1403290",
+       "titolo": "Mepolizumab treatment in patients with severe eosinophilic asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1056/NEJMoa1403290",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25199059/"
+      }
+     ]
+    },
+    {
+     "nome": "IL-5 (reslizumab)",
+     "testo": "Reslizumab, anticorpo umanizzato anti-IL-5, ha ridotto in modo significativo le esacerbazioni in due studi di fase 3 randomizzati, in doppio cieco e controllati con placebo, su asma non controllato con eosinofili ematici elevati.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25736990",
+       "doi": "10.1016/S2213-2600(15)00042-9",
+       "titolo": "Reslizumab for inadequately controlled asthma with elevated blood eosinophil counts: results from two multicentre, parallel, double-blind, randomised, placebo-controlled, phase 3 trials.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/S2213-2600(15)00042-9",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25736990/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore alfa di IL-5 (benralizumab)",
+     "testo": "Benralizumab è diretto contro la subunità alfa del recettore di IL-5. Nello studio SIROCCO (randomizzato, in doppio cieco, controllato con placebo) su asma grave non controllato con eosinofili ≥300 cellule/µL ha ridotto il tasso annuo di esacerbazioni rispetto al placebo (rapporto 0,55 e 0,49 nei due regimi).",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27609408",
+       "doi": "10.1016/S0140-6736(16)31324-1",
+       "titolo": "Efficacy and safety of benralizumab for patients with severe asthma uncontrolled with high-dosage inhaled corticosteroids and long-acting β2-agonists (SIROCCO): a randomised, multicentre, placebo-controlled phase 3 trial.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/S0140-6736(16)31324-1",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27609408/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore alfa di IL-4 (dupilumab)",
+     "testo": "Dupilumab, diretto contro il recettore alfa di IL-4 (blocca IL-4 e IL-13), in uno studio randomizzato su asma non controllato da moderato a grave ha ridotto il tasso annuo di esacerbazioni gravi rispetto al placebo (0,46 contro 0,87).",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29782217",
+       "doi": "10.1056/NEJMoa1804092",
+       "titolo": "Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1056/NEJMoa1804092",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29782217/"
+      }
+     ]
+    },
+    {
+     "nome": "TSLP (tezepelumab)",
+     "testo": "Tezepelumab blocca la TSLP. Nello studio NAVIGATOR, in asma grave non controllato, ha ridotto il tasso annuo di esacerbazioni rispetto al placebo (rapporto 0,44), con una riduzione anche nei pazienti con eosinofili ematici <300 cellule/µL (rapporto 0,59).",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33979488",
+       "doi": "10.1056/NEJMoa2034975",
+       "titolo": "Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1056/NEJMoa2034975",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33979488/"
+      }
+     ]
+    },
+    {
+     "nome": "TSLP (tezepelumab): analisi aggregata",
+     "testo": "In un'analisi aggregata di due studi randomizzati in doppio cieco (PATHWAY e NAVIGATOR, 1334 pazienti con asma grave non controllato), tezepelumab ha ridotto il tasso annuo di esacerbazioni del 60% rispetto al placebo; la riduzione si è osservata sia nei pazienti con infiammazione di tipo 2 alta sia in quelli con tipo 2 bassa.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37015033",
+       "doi": "10.1164/rccm.202210-2005OC",
+       "titolo": "Efficacy of Tezepelumab in Severe, Uncontrolled Asthma: Pooled Analysis of the PATHWAY and NAVIGATOR Clinical Trials.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1164/rccm.202210-2005OC",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37015033/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore β2-adrenergico (β2-agonisti)",
+     "testo": "I β2-agonisti a breve e a lunga durata sono broncodilatatori che agiscono attivando il recettore β2-adrenergico; gli agonisti β2 inalati producono un rapido rilassamento della muscolatura liscia bronchiale.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38945277",
+       "doi": "10.1016/j.bcp.2024.116403",
+       "titolo": "ROS-mediated regulation of β2AR function: Does oxidation play a meaningful role towards β2-agonist tachyphylaxis in airway obstructive diseases?",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.bcp.2024.116403",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38945277/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore β2-adrenergico: effetto dell'ossidazione (sperimentale)",
+     "testo": "In anelli tracheali di topo, fettine di polmone murine e cellule muscolari lisce bronchiali umane in coltura, la fosfatidilcolina ossidata OxPAPC riduce la broncodilatazione da agonista β2, sopprimendo via proteina chinasi C la segnalazione del cAMP mediata dal β2AR a monte dell'adenilato ciclasi. È un dato sperimentale, non clinico.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42296335",
+       "doi": "10.1093/ajrcmb/aanag127",
+       "titolo": "Oxidized phosphatidylcholines inhibit airway smooth muscle β2-adrenergic receptors via protein kinase C.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1093/ajrcmb/aanag127",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42296335/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore CysLT1 (montelukast)",
+     "testo": "Montelukast è descritto come antagonista potente e selettivo del recettore dei leucotrieni cisteinilici CysLT1; attenua infiammazione, broncocostrizione e iperreattività guidate dai leucotrieni.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40553531",
+       "doi": "10.59556/japi.73.0936",
+       "titolo": "Montelukast: A Scientific and Legal Review.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.59556/japi.73.0936",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40553531/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettori dei leucotrieni cisteinilici",
+     "testo": "I recettori CysLT1, CysLT2 e CysLT3 (GPR99) sono recettori ad alta affinità dei leucotrieni cisteinilici; gli antagonisti di CysLT1 hanno effetti antinfiammatori e broncodilatatori.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31591069",
+       "doi": "10.1016/j.resinv.2019.08.003",
+       "titolo": "Current state and future prospect of the therapeutic strategy targeting cysteinyl leukotriene metabolism in asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.resinv.2019.08.003",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31591069/"
+      }
+     ]
+    },
+    {
+     "nome": "Antagonisti dei leucotrieni: sicurezza (bambini)",
+     "testo": "Una revisione sistematica con meta-analisi in bambini segnala un possibile segnale di eventi neuropsichiatrici per montelukast e altri antagonisti dei leucotrieni, con entità e causalità incerte e certezza molto bassa.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43229762",
+       "doi": "10.1111/pai.70603",
+       "titolo": "A systematic review and meta-analysis on neuropsychiatric adverse events with leukotriene receptor antagonists in children: An EAACI task force report.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1111/pai.70603",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43229762/"
+      }
+     ]
+    },
+    {
+     "nome": "Montelukast più corticosteroidi inalatori: sicurezza",
+     "testo": "Una meta-analisi di 6 studi (559 bambini e adolescenti) su montelukast più corticosteroidi inalatori contro corticosteroidi inalatori soli ha trovato eventi neuropsichiatrici nel 12,1% contro l'8,6%, rapporto di rischio 1,41 (IC 95% 0,89–2,22), non significativo; gli autori giudicano l'evidenza incerta.",
+     "livello": "umano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42501004",
+       "doi": "10.1080/02770903.2026.2706354",
+       "titolo": "Risk of neuropsychiatric adverse events with montelukast combined with inhaled corticosteroids (ICS) in the treatment of asthma in children and adolescents: a systematic review and meta-analysis.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1080/02770903.2026.2706354",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42501004/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettori muscarinici (antagonisti a lunga durata)",
+     "testo": "Bloccando i recettori muscarinici presenti nel polmone, gli antagonisti muscarinici a lunga durata (LAMA) migliorano la funzione polmonare. Il sottotipo di recettore non è indicato nell'abstract letto.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39676750",
+       "doi": "10.1111/all.16436",
+       "titolo": "The Bronchodilator and Anti-Inflammatory Effect of Long-Acting Muscarinic Antagonists in Asthma: An EAACI Position Paper.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1111/all.16436",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39676750/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore dei glucocorticoidi: resistenza (1)",
+     "testo": "Nell'asma grave la ridotta risposta ai glucocorticoidi è un problema clinico importante. Tra i meccanismi proposti di resistenza compaiono la sovraespressione di GRβ, la minore traslocazione nel nucleo di GRα per attivazione della via MAPK e l'inattivazione di HDAC2 da stress ossidativo.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41237810",
+       "doi": "10.1055/a-2746-4469",
+       "titolo": "Glucocorticoid Treatment in Severe Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1055/a-2746-4469",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41237810/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore dei glucocorticoidi: resistenza (2)",
+     "testo": "Nell'asma grave la risposta ai glucocorticoidi è ridotta; tra i meccanismi proposti di resistenza la rassegna indica modifiche post-traduzionali del recettore dei glucocorticoidi e una forte riduzione di attività ed espressione di HDAC2, per stress ossidativo/nitrativo e per inibizione di PI3K-δ.",
+     "livello": "consolidato",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27796513",
+       "doi": "10.1007/164_2016_62",
+       "titolo": "Glucocorticosteroids.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1007/164_2016_62",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27796513/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore dei glucocorticoidi: stress e bersagli in studio",
+     "testo": "Tra i meccanismi studiati della resistenza ai glucocorticoidi c'è la perdita di funzione di HDAC2; alcuni inibitori di PI3K-δ mirano a ripristinarla e inibitori di p38 MAPK riducono la fosforilazione del recettore dei glucocorticoidi. Stress cronico e fattori genetici sono citati come cause di sensibilità ridotta.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32224031",
+       "doi": "10.1016/j.clinthera.2020.03.002",
+       "titolo": "Chronic Stress and Glucocorticoid Receptor Resistance in Asthma.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1016/j.clinthera.2020.03.002",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32224031/"
+      }
+     ]
+    },
+    {
+     "nome": "Recettore dei glucocorticoidi: orologio biologico (sperimentale)",
+     "testo": "Nel topo con asma da acari della polvere, la perdita del componente dell'orologio biologico BMAL1 rende le cellule epiteliali delle vie aeree resistenti ai glucocorticoidi, riducendo la fosforilazione del recettore attraverso l'asse DUSP4-p38 MAPK. Dato sperimentale, non dimostrato nell'uomo.",
+     "livello": "animale",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41208877",
+       "doi": "10.7150/ijbs.119486",
+       "titolo": "Disruption of the Clock Component BMAL1 in HDM-induced Asthma Causes GC Resistance in Airway Epithelial Cells by Regulating GR Phosphorylation through the DUSP4-p38MAPK Pathway.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.7150/ijbs.119486",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41208877/"
+      }
+     ]
+    },
+    {
+     "nome": "IL-17 (ipotesi)",
+     "testo": "IL-17 (cellule Th17) è implicata nello sviluppo dell'asma grave, insieme a un infiltrato misto neutrofilo-eosinofilo e alla scarsa risposta ai glucocorticoidi; la revisione la considera una via su cui si potrebbe intervenire, ma il suo ruolo va ancora chiarito.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31498708",
+       "doi": "10.1080/17476348.2019.1666002",
+       "titolo": "Role of IL-17 in asthma pathogenesis and its implications for the clinic.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1080/17476348.2019.1666002",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31498708/"
+      }
+     ]
+    },
+    {
+     "nome": "CXCL8 e CXCR2 (ipotesi)",
+     "testo": "CXCL8 e il suo recettore CXCR2 sono citati, insieme a Th1/Th17, inflammasoma, IL-6 e alarmine, tra le vie candidate nell'asma T2-bassa, come ipotesi da verificare.",
+     "livello": "ipotesi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42619443",
+       "doi": "10.1080/02770903.2026.2721176",
+       "titolo": "T2-low asthma: mechanistic pathways, biomarkers, and emerging therapeutic strategies.",
+       "verificata": true,
+       "url_doi": "https://doi.org/10.1080/02770903.2026.2721176",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42619443/"
+      }
+     ]
+    }
+   ],
+   "risultati": {
+    "biologici": [
+     {
+      "testo": "Nello studio MESILICO, 41 pazienti con asma grave eosinofilico a esordio tardivo sono stati sottoposti a broncoscopia; in 34 con biopsie appaiate, dopo 12 mesi di mepolizumab sono diminuiti lo spessore della membrana basale sub-epiteliale, l'area e lo spessore dello strato di muscolo liscio (P<0,001).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "39521278",
+        "doi": "10.1016/j.jaci.2024.10.024",
+        "titolo": "Effect of mepolizumab in airway remodeling in patients with late-onset severe asthma with an eosinophilic phenotype.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/j.jaci.2024.10.024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39521278/"
+       }
+      ]
+     },
+     {
+      "testo": "Secondo una revisione sistematica, i trattamenti biologici hanno ridotto il punteggio dei tappi di muco alla TC rispetto al placebo (tre studi randomizzati: uno su tezepelumab e due su dupilumab); per gli altri biologici ci sono solo studi osservazionali.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "41559746",
+        "doi": "10.1186/s12931-026-03501-z",
+        "titolo": "Effectiveness of biologics for reducing occlusive mucus plugs in patients with severe asthma: a systematic review.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1186/s12931-026-03501-z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41559746/"
+       }
+      ]
+     }
+    ],
+    "fisiologici": [
+     {
+      "testo": "Una meta-analisi in rete (8 studi randomizzati, 6461 pazienti, asma eosinofilico) conclude che mepolizumab, benralizumab e dupilumab hanno differenze minime di efficacia e sicurezza.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "35772597",
+        "doi": "10.1016/j.jaci.2022.05.024",
+        "titolo": "Comparative efficacy of mepolizumab, benralizumab, and dupilumab in eosinophilic asthma: A Bayesian network meta-analysis.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/j.jaci.2022.05.024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35772597/"
+       }
+      ]
+     },
+     {
+      "testo": "Nell'asma dipendente da corticosteroidi orali, una meta-analisi in rete (7 studi randomizzati, 1052 pazienti) trova che benralizumab, dupilumab e mepolizumab sono superiori al placebo nel ridurre la quantità di corticosteroidi orali; tralokinumab, tezepelumab e reslizumab sottocutaneo non risultano superiori al placebo su questo esito. Certezza dell'evidenza da bassa a moderata.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "37972921",
+        "doi": "10.1016/j.jaip.2023.11.007",
+        "titolo": "Efficacy and Safety of Biologics for Oral Corticosteroid-Dependent Asthma: A Systematic Review and Network Meta-Analysis.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/j.jaip.2023.11.007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37972921/"
+       }
+      ]
+     },
+     {
+      "testo": "Una meta-analisi di 5 studi randomizzati ha trovato che l'associazione di corticosteroide inalatorio e β2-agonista a breve durata usata al bisogno ha ridotto in modo significativo il tasso di esacerbazioni rispetto al solo β2-agonista a breve durata al bisogno (rapporto 0,69; IC 95% 0,52–0,91).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "42704292",
+        "doi": "10.1080/02770903.2026.2730882",
+        "titolo": "Inhaled corticosteroids with short-acting β2-agonists as rescue therapy for asthma: a systematic review and meta-analysis of randomized controlled trials.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1080/02770903.2026.2730882",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42704292/"
+       }
+      ]
+     },
+     {
+      "testo": "In bambini sotto i 12 anni, una meta-analisi (4 studi randomizzati e 2 osservazionali, 1210 pazienti) ha trovato che gli antagonisti muscarinici a lunga durata aggiunti ai corticosteroidi inalatori migliorano in modo significativo il picco di VEMS (FEV1).",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "40441924",
+        "doi": "10.1016/j.prrv.2025.04.003",
+        "titolo": "Long-acting muscarinic antagonists as add-on treatment for asthma in children under age 12: a systematic review and meta-analysis.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/j.prrv.2025.04.003",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40441924/"
+       }
+      ]
+     },
+     {
+      "testo": "Una rassegna riferisce che in alcuni pazienti trattati con farmaci biologici la funzione polmonare, prima ridotta in modo fisso, si è normalizzata; gli studi originali non sono stati letti.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "35950646",
+        "doi": "10.1111/all.15473",
+        "titolo": "Biologics and airway remodeling in severe asthma.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1111/all.15473",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35950646/"
+       }
+      ]
+     }
+    ],
+    "chimici": [
+     {
+      "testo": "Barriera epiteliale danneggiata, stress ossidativo e rilascio di alarmine, indotti dagli inquinanti, sono sostenuti da campioni di vie aeree umane e da alcune esposizioni controllate.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "43240518",
+        "doi": "10.1016/j.ecoenv.2026.121222",
+        "titolo": "Pollutant-induced airway epithelial injury in asthma: A narrative review of convergent innate immune, neuroimmune and epigenetic pathways and the strength of the evidence.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/j.ecoenv.2026.121222",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43240518/"
+       }
+      ]
+     }
+    ],
+    "biochimici": [
+     {
+      "testo": "Nei gruppi di controllo di 22 studi randomizzati (ORACLE2, 6513 pazienti) le soglie usate per definire l'infiammazione di tipo 2 «duplicemente alta» erano eosinofili nel sangue ≥0,3 ×10^9/L e FeNO ≥35 ppb.",
+      "livello": "umano",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "43098163",
+        "doi": "10.1016/S2213-2600(26)00290-0",
+        "titolo": "Association of BMI with type 2 biomarkers, asthma burden, and severe asthma attack risk: an analysis of control groups of the ORACLE2 patient-level meta-analysis.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1016/S2213-2600(26)00290-0",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098163/"
+       }
+      ]
+     },
+     {
+      "testo": "Secondo una rassegna, il legame delle IgE al recettore FcεRI di mastociti e basofili richiede un glicano oligomannosidico; la sialilazione delle IgE riduce la loro capacità di innescare la degranulazione.",
+      "livello": "consolidato",
+      "fonti": [
+       {
+        "tipo": "PMID",
+        "id": "40322856",
+        "doi": "10.1111/imr.70032",
+        "titolo": "Glycobiology of IgE.",
+        "verificata": true,
+        "url_doi": "https://doi.org/10.1111/imr.70032",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40322856/"
+       }
+      ]
+     }
+    ]
+   },
+   "lacune": [
+    "Sono stati letti soltanto gli abstract (PubMed), da due letture indipendenti (ricerca e controllo): i testi completi, le tabelle e i numeri dei singoli studi non sono stati riletti. Molte fonti sono rassegne narrative; alcuni studi hanno autori di aziende farmaceutiche.",
+    "Omalizumab: nel record PubMed dello studio (PMID 21536936) compare l'avviso di una correzione pubblicata (PMID 31569247, Ann Intern Med 2019); il suo contenuto non è stato letto e i numeri della scheda sono quelli dell'abstract originale. Rileggerla prima di citarli.",
+    "Meccanismo normale del recettore dei glucocorticoidi (inibizione di NF-κB e AP-1, richiamo di HDAC2) ed effetto sugli eosinofili: non trovati negli abstract letti; sono descritti soprattutto i meccanismi di resistenza.",
+    "Recettore β2-adrenergico: non trovata una rassegna che descriva nell'abstract la catena Gs, adenilato ciclasi, cAMP, protein chinasi A. Recettore muscarinico M3 e tiotropio: nessuna fonte letta li nomina esplicitamente.",
+    "Mastociti ed eosinofili come fonte dei leucotrieni cisteinilici, e istamina o prostaglandina D2 come mediatori della degranulazione: non verificati negli abstract letti. Per questo la catena non collega le IgE ai leucotrieni.",
+    "Asma non di tipo 2 (neutrofilica, Th17): lette solo rassegne e una prospettiva su IL-17; non risulta nei testi letti se esistano studi di blocco di IL-17 o di CXCL8/CXCR2, e non sono state cercate linee guida (GINA, ERS/ATS).",
+    "Non cercati: asma professionale, da sforzo, microbioma, ruolo di IL-6 e TNF, studi sul tiotropio negli adulti, confronti diretti fra tutti e cinque i biologici (per reslizumab non c'è meta-analisi sulle esacerbazioni; per tezepelumab c'è solo l'analisi aggregata di due studi citata nella scheda).",
+    "Fonti sui trial: le meta-analisi su biologici e farmaci di base hanno in parte autori di aziende farmaceutiche; numeri e conflitti non sono stati riletti nei testi completi.",
+    "Altre piattaforme: nessuna tratta i meccanismi dell'asma. Contengono solo dati preclinici su un fungo (Lignosus rhinocerus), un'analisi computazionale su un rimedio ayurvedico e un dato di densità ossea in adulti asmatici; non sono stati riletti alla fonte e non sono usati in questa scheda.",
+    "ChEMBL non è stato consultato per questa scheda (servizio non disponibile al momento della ricerca): i bersagli dei farmaci derivano da PubMed."
+   ],
+   "conclusioni": "Il quadro meglio sostenuto dalle fonti lette è l'asma di tipo 2: stimoli sull'epitelio, alarmine (TSLP, IL-33, IL-25), cellule Th2 e ILC2, IL-4, IL-5 e IL-13, IgE ed eosinofili, muco e iperreattività, con rimodellamento nel tempo. I bersagli di questa catena (IgE, IL-5 e suo recettore, recettore di IL-4, TSLP) sono quelli degli anticorpi che in studi randomizzati su asma grave o da moderato a grave hanno ridotto le riacutizzazioni. Le forme non di tipo 2 sono poco chiare e senza un bersaglio specifico dimostrato; il blocco di TSLP (tezepelumab) ha ridotto le riacutizzazioni anche nei pazienti con tipo 2 basso in un'analisi aggregata di due studi. Questa scheda descrive meccanismi e studi: non è un'indicazione di cura.",
+   "note": "Informazioni bibliografiche da PubMed (abstract). Prima di citare i numeri dei singoli studi, rileggere il testo completo.",
+   "pdf": "reports/asma.pdf"
+  },
+  {
    "id": "carcinoma-mammario-metastasi-ossee",
    "titolo": "Carcinoma mammario con metastasi ossee",
    "domanda": "Carcinoma mammario con metastasi ossee",
